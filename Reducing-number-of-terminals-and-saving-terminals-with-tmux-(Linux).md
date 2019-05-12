@@ -8,11 +8,11 @@ tmux new     ->   starts new session
 
 tmux list-sessions
 
-tmux kill-session -t (num_of_sess)      
+tmux kill-session -t <num_of_sess>      
 
 tmux kill-server  -> kill all sessions
 
-tmux attach -t (num_of_sess)
+tmux attach -t <num_of_sess>
 
 ### shortcuts for other commands (all these start with Ctrl-b, release)
 c -> new window
