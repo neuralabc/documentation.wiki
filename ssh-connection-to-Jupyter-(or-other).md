@@ -1,6 +1,6 @@
 # General Format
 ### Open a Terminal
-ssh user@hostname -p8889
+ssh user@hostname -p9999
 
 cd directory_to_work
 
