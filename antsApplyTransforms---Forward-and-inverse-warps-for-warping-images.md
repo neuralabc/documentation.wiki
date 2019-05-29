@@ -6,7 +6,7 @@ ${ANTSPATH}antsApplyTransforms \
   -i movingImage.nii.gz \ 
   -r fixedImage.nii.gz \  
   -t movingToFixed_**secondLevel**_1Warp.nii.gz \
-  -t movingToFixed_**secondLevel_**0GenericAffine.mat \
+  -t movingToFixed_**secondLevel**_0GenericAffine.mat \
   -t movingToFixed_**firstLevel**_1Warp.nii.gz \
   -t movingToFixed_**firstLevel**_0GenericAffine.mat \  
   -o movingToFixedDeformed.nii.gz
