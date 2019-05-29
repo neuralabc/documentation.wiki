@@ -23,5 +23,5 @@ ${ANTSPATH}antsApplyTransforms \
   -n GenericLabel[Linear] \
   -o labelsToMovingDeformed.nii.gz
 
-The 1 after [*GenericAffine.mat,1] inverts the original affine matix
+The 1 after [*GenericAffine.mat,1] invert the original affine matix
 -n --interpolation: Linear, NearestNeighbor, Multilabel, Gaussian (described in help function of antsApplyTransforms)
