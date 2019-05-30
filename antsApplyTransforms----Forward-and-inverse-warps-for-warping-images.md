@@ -2,10 +2,8 @@ In general, it is best to apply warps in a single step to avoid interpolation er
 
 Here, "firstlevel" refers to a (for example) within-subject design where an individual is co-registered across multiple timepoints; "secondlevel" would be the warps/affines for the co-registration between individuals in the group (i.e., that was used to generate a study-specific group template).
 
-With ATNs, when using several transformations the transformations are pushed onto a transformation stack. The transformation that should be *applied first* has to be on top of the stack and therefore the *last* transformation pushed onto the stack. As *all* registrations that require rigid/affine transformations should compute this prior to non-linear warping, within each level this should be *applied first*.
+With ATNs, when using several transformations the transformations are pushed onto a transformation stack. The transformation that should be **applied first** has to be on top of the stack and therefore the **last** transformation pushed onto the stack. As **all** registrations that require rigid/affine transformations should compute this prior to non-linear warping, within each level this should be **applied first**.
 
-# -n denotes interpolation type
- 
 # Deforming the moving image to fixed space (multi-level registration (example for 2 levels)):
 ${ANTSPATH}antsApplyTransforms \
   -d 3 \
