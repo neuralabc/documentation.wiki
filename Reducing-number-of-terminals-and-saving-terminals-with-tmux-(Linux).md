@@ -1,3 +1,5 @@
+Note: tmux is installed on the server and all lab machines by default
+
 ## tmux allows many sessions, each of which can have many windows, and run in the background (allows to save a session)
 
 ### Install
