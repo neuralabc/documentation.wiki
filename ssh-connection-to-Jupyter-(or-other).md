@@ -1,15 +1,15 @@
 # General Format
 ### Open a Terminal
-ssh user@hostname -p9999
+ssh user@hostname 
 
 cd directory_to_work
 
 module load anaconda3
 
-jupyter lab/notebook --port=8889 --no-browser
+jupyter notebook --port=8889 --no-browser
 
-### Open new terminal
-ssh -N -f -L localhost:8888:localhost:8889 user@hostname -p9999
+### Open new terminal on your computer
+ssh -N -f -L localhost:8888:localhost:8889 user@hostname
 
 ### You can now open a browser and type localhost:8888, which will connect you
 
