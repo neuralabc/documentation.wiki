@@ -53,7 +53,7 @@ Then type in your password.
 You can now access your files. FOR MORE INFORMATION ON HOW TO ACCESS JUPYTER NOTEBOOK FROM THE VPN SEE: 
 * # _**ssh connection to Jupyter (or other) on the side bar**_
 
-Say that you want to add a file: 
+Now, say that you want to add a file: 
 
 To change your password write:
 
