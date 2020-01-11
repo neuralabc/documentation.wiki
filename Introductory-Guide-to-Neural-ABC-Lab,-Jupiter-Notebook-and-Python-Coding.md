@@ -51,7 +51,7 @@ Then, sign into your account (NETNAME and password) from home. To access the com
 Then type in your password. 
 
 You can now access your files. FOR MORE INFORMATION ON HOW TO ACCESS JUPYTER NOTEBOOK FROM THE VPN SEE: 
-* ssh connection to Jupyter (or other)
+* # _**ssh connection to Jupyter (or other) on the side bar**_
 
 Say that you want to add a file: 
 
