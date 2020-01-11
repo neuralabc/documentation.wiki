@@ -50,7 +50,10 @@ Then, sign into your account (NETNAME and password) from home. To access the com
 ``ssh your_file_lab_name@neuralabccs01``
 Then type in your password. 
 
-You can now access your files. Say that you want to add a file: 
+You can now access your files. FOR MORE INFORMATION ON HOW TO ACCESS JUPYTER NOTEBOOK FROM THE VPN SEE: 
+* ssh connection to Jupyter (or other)
+
+Say that you want to add a file: 
 
 To change your password write:
 
