@@ -1,14 +1,22 @@
 # General Format
-### Open a Terminal
-ssh user@hostname 
+### Open a Terminal and ssh to the server
+```ssh user@hostname```
 
-cd directory_to_work
+Navigate to where you will be working with the jupyter notebook
 
-module load anaconda3
+```cd directory_to_work```
 
-jupyter notebook --port=8889 --no-browser
+Load the anaconda environment (and any others that you need!)
 
-### Open new terminal on your computer and forward the port for your browser to use
+```module load anaconda3```
+
+Start the jupyter notebook and/or jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_)
+
+```jupyter notebook --port=8889 --no-browser```
+
+```jupyter lab --port=8889 --no-browser```
+
+### On your local computer, open a new terminal and forward the port for your browser to use
 Local address:port is listed first, then remote address:port (i.e., to <-- from)
 
 ```ssh -N -L localhost:8888:localhost:8889 user@hostname```
