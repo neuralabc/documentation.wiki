@@ -1,0 +1,39 @@
+# General Format
+### Open a Terminal
+ssh user@hostname 
+
+cd directory_to_work
+
+module load anaconda3
+
+jupyter notebook --port=8889 --no-browser
+
+### Open new terminal on your computer and forward the port for your browser to use
+Local address:port is listed first, then remote address:port (i.e., to <-- from)
+
+```ssh -N -L localhost:8888:localhost:8889 user@hostname```
+
+To end forwarding, simply cancel the running process with ```ctrl-c```
+
+Add ```-f``` if you do not want the ssh process to be launched in the background
+
+```ssh -N -f -L localhost:8888:localhost:8889 user@hostname```
+
+When you are finished, find process id with ```ps ax |grep ssh``` and ```kill <PID>```
+
+### You can now open a browser and navigate to ```localhost:8888```, which will connect you
+
+# Extra
+### If you are a lazy typer/ssh-er, you might want to create a config file
+This allows you to only type in "ssh your-alias"
+
+Here is how the file should look:
+
+https://www.youtube.com/watch?v=bO9eX5JIHdE
+
+the appropriate directory of this file will depend on your operating system, so use google.
+
+
+
+
+
