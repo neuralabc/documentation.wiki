@@ -29,6 +29,8 @@ Add ```-f``` if you do not want the ssh process to be launched in the background
 
 When you are finished, find process id with ```ps ax |grep ssh``` and ```kill <PID>```
 
+Then kill your remote jupyter kernel by (if you logged out) logging back in, re-opening the tmux session, and typing ```ctrl-c ctrl-c```
+
 ### You can now open a browser and navigate to ```localhost:8888```, which will connect you
 
 # Extra
