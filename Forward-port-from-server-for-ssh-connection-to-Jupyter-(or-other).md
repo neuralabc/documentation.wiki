@@ -10,7 +10,7 @@ Load the anaconda environment (and any others that you need!)
 
 ```module load anaconda3```
 
-Start the jupyter notebook and/or jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_)
+Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_)
 
 ```jupyter notebook --port=8889 --no-browser```
 
