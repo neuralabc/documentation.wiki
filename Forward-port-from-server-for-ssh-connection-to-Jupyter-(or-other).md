@@ -27,7 +27,7 @@ Add ```-f``` if you do not want the ssh process to be launched in the background
 
 ```ssh -N -f -L localhost:8888:localhost:8889 user@hostname```
 
-When you are finished, find process id with ```ps ax |grep ssh``` and ```kill <PID>```
+When you are finished, find process id with ```ps ax |grep ssh``` (ONLY USE THIS FOR A LONG FILE THAT CORRESPONDS TO YOUR MAIN LINK to the computer) and ```kill <PID>```
 
 Then kill your remote jupyter kernel by (if you logged out) logging back in, re-opening the tmux session, and typing ```ctrl-c ctrl-c```
 
