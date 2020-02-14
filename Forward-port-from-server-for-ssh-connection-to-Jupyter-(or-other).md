@@ -1,5 +1,5 @@
 # General Format
-### Open a Terminal and ssh to the server
+### Open a Terminal and ssh to the server or workstation
 ```ssh user@hostname```
 
 Navigate to where you will be working with the jupyter notebook
@@ -23,6 +23,10 @@ Local address:port is listed first, then remote address:port (i.e., to <-- from)
 
 To end forwarding, simply cancel the running process with ```ctrl-c```
 
+Add ```-X``` at the end to enable X11 forwarding, which *should* allow some access to visualizations from the command line terminal available in jupyter lab (though it seems a bit flaky...)
+
+```ssh -N -L localhost:8888:localhost:8889 user@hostname -X```
+
 Add ```-f``` if you do not want the ssh process to be launched in the background
 
 ```ssh -N -f -L localhost:8888:localhost:8889 user@hostname```
@@ -34,6 +38,10 @@ Then kill your remote jupyter kernel by (if you logged out) logging back in, re-
 ### You can now open a browser and navigate to ```localhost:8888```, which will connect you
 
 # Extra
+### Comprehensive how-to for port forwarding magic
+https://thedatafrog.com/en/remote-jupyter-notebooks/
+
+
 ### If you are a lazy typer/ssh-er, you might want to create a config file
 This allows you to only type in "ssh your-alias"
 
