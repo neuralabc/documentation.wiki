@@ -2,6 +2,8 @@ Note: tmux is installed on the server and all lab machines by default
 
 ## tmux allows many sessions, each of which can have many windows, and run in the background (allows to save a session)
 
+One of the benefits of this is that your terminal sessions within tmux will remain active after you have logged out. This is particularly useful for ensuring that longer term processing continues to run after you have gone to bed. Note that all tmux sessions will be lost if / when the machine reboots.
+
 ### Install
 sudo apt install tmux
 
