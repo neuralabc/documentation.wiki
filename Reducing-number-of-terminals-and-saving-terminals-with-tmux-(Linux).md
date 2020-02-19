@@ -5,7 +5,8 @@ Note: tmux is installed on the server and all lab machines by default
 One of the benefits of this is that your terminal sessions within tmux will remain active after you have logged out. This is particularly useful for ensuring that longer term processing continues to run after you have gone to bed. Note that all tmux sessions will be lost if / when the machine reboots.
 
 ### Install
-sudo apt install tmux
+Note: Not necessary on the lab computers
+```sudo apt install tmux```
 
 ### General commands
 ```tmux new```     ->   starts new session
