@@ -6,6 +6,7 @@ One of the benefits of this is that your terminal sessions within tmux will rema
 
 ### Install
 Note: Not necessary on the lab computers
+
 ```sudo apt install tmux```
 
 ### General commands
