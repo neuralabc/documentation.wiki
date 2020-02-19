@@ -215,13 +215,13 @@ Boolian numbers = 0 or 1. Namely, TRUE or FALSE information.
 i.e. is_male = TRUE or FALSE
 Working with strings in Python: 
 
-Print(“hello world”).
+print(“hello world”).
 
 But say that you wanted to have this on two different lines: 
-Print(“hello\nworld”)
+print(“hello\nworld”)
 
-To add a backslach = Print(“hello\world”)
-To add a specific punctuation mark (i.e. “) = Print(“hello\”world””)
+To add a backslash = print(“hello\world”)
+To add a specific punctuation mark (i.e. “) = print(“hello\”world””)
 
 In addition, can create a string variable:
 Phrase = “I can’t get”
@@ -276,10 +276,10 @@ Can also use functions. The most common will follow.
 3. 3)	Print(max(4,6)) = tells you the higher number.
 4. 4)	Print(min(4,8)) = gives the lowest number.
 5. 5)	Print(round(3.7)) = rounds the number. 
-6. 6)	from math import* = Used for more complicated mathematics.
-    * a.	Print(floor(3.7) = takes the lowest number
-    * b.	Print(ceil(3.7) =  takes the highest number
-    * 7)	Print(sqrt(36)) = square root functions
+6. 6)	from math import* = Used for more complicated mathematics. (all of these functions are also available by importing [numpy](https://numpy.org/), which deals more effectively with multidimensional data)
+    * a.	print(floor(3.7) = takes the lowest number
+    * b.	print(ceil(3.7) =  takes the highest number
+    * 7)	print(sqrt(36)) = square root functions
 *More math functions on Python. 
 
 Getting input from users: 
