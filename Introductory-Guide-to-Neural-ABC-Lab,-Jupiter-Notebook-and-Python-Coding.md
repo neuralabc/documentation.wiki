@@ -21,6 +21,7 @@ NB: The following information derives from the work conducted by those at the fo
 * https://www.geeksforgeeks.org/python-programming-language/
 * https://www.youtube.com/watch?v=rfscVS0vtbw
 * https://swcarpentry.github.io/python-novice-inflammation/
+* https://towardsdatascience.com/jypyter-notebook-shortcuts-bf0101a98330
 * As well as notes from Data Scientifique (Nov, 2019)
 
 **Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?**
