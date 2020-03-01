@@ -10,7 +10,7 @@ Load the anaconda environment (and any others that you need!)
 
 ```module load anaconda3```
 
-Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_)
+Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_) - THE TRICK IS TO DO THIS ON THE SAME TAB AS ONE YOU USED TO SIGN IN.
 
 ```jupyter notebook --port=8889 --no-browser```
 
@@ -19,7 +19,9 @@ Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can 
 ### On your local computer, open a new terminal and forward the port for your browser to use
 Local address:port is listed first, then remote address:port (i.e., to <-- from)
 
-```ssh -N -L localhost:8888:localhost:8889 user@hostname```
+```ssh -N -L localhost:8888:localhost:8889 user@hostname``` 
+
+### HERE's THE TRICK. On your prior tab/window/terminal (especially for Macs) replace the ```local host 8889``` with the local host that your computer TELLS YOU. Then enter your username@neuralabccs01 and password and go straight to opening a browser and writing, as seen below for ```local host: 888```  
 
 To end forwarding, simply cancel the running process with ```ctrl-c```
 
