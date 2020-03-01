@@ -1,18 +1,18 @@
 # General Format
-### Open a Terminal and ssh to the server or workstation
-```ssh user@hostname```
+### Open a NEW Terminal and ssh to the server or workstation by:
+```ssh user@hostname``` i.e ```ssh username@neuralabccs01```. Then add password
 
-Navigate to where you will be working with the jupyter notebook
+Navigate your root to where you will be working with jupyter notebook
 
 ```cd directory_to_work```
 
 Load the anaconda environment (and any others that you need!)
 
-```module load anaconda3```
+```module load anaconda3 example_module2```
 
-Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_) - THE TRICK IS TO DO THIS ON THE SAME TAB AS ONE YOU USED TO SIGN IN.
+Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_) - ANOTHER TRICK IS TO DO THIS ON THE SAME TAB AS ONE YOU USED TO SIGN IN.
 
-```jupyter notebook --port=8889 --no-browser```
+```jupyter notebook --port=8889 --no-browser``` - USE THIS ONE
 
 ```jupyter lab --port=8889 --no-browser```
 
