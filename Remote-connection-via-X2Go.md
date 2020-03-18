@@ -54,6 +54,7 @@ _Pros:_
 * It will mirror your screen in the lab
 
 _Cons:_
+* You need to be logged in into the computer you want to access in the lab!
 * Resolution is not optimal (will use the resolution on your lab monitor)
 * Slower than LXDE
 * Since everything will be shown on the monitor in the lab, multiple logins to the same computer might not be possible
