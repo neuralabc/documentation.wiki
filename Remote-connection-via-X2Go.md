@@ -22,6 +22,9 @@ For the graphical part of remote desktop sessions, X2Go uses No Machine NX3 tech
 Download X2Go Client here: https://wiki.x2go.org/doku.php
 
 ## Usage
+
+Connect to Concordia VPN
+
 ### Server settings:
 Session name: (however you want to call it)
 
