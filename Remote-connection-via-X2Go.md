@@ -22,6 +22,38 @@ For the graphical part of remote desktop sessions, X2Go uses No Machine NX3 tech
 Download X2Go Client here: https://wiki.x2go.org/doku.php
 
 ## Usage
+### Server settings:
+Session name: (however you want to call it)
+
+Host: neuralabcws02.concordia.ca           (or: neuralabcws01, neuralabcws03, neuralabccs01)
+Login: username
+SSH port: 22
+
+### Session type
+You can choose between 2 different session types: **LXDE** and **Connect to local desktop**
+
+**LXDE**
+
+_Pros:_
+* You can start a session even when you are completely logout out on the computer in NeuralABC
+* Less resources are needed
+
+_Cons:_
+* Doesn't reconnect to a previous session (since the update)
+  * Will open a completely new session (even when your internet connection was interrupted) 
+  * If you have started tmux in your X2Go using LXDE session, tmux will be closed as soon as you close your session window or loose internet connection
+  * If you have left an internet browser open in NeuralABC you need to kill it first to be able to use it in your remote session (i.e killall -9 chrome)
+
+**Connect to local desktop**
+
+_Pros:_
+* You can always continue where you have left 
+* It will mirror your screen in the lab
+
+_Cons:_
+* Resolution is not optimal (will use the resolution on your lab monitor)
+* Slower than LXDE
+* Since everything will be shown on the monitor in the lab, multiple logins to the same computer might not be possible
 
 
 ## Reference
