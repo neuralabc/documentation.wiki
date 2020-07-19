@@ -33,11 +33,11 @@ Add ```-f``` if you do not want the ssh process to be launched in the background
 
 ```ssh -N -f -L localhost:8888:localhost:8889 user@hostname```
 
+### You can now open a browser and navigate to ```localhost:8888```, which will connect you to Jupiter notebook
+
 When you are finished, find the running process id in your local computer (linux) ```ps ax |grep ssh``` and ```kill <PID>```
 
 Then kill your remote jupyter kernel by (if you logged out) logging back in, re-opening the tmux session, and typing ```ctrl-c ctrl-c```
-
-### You can now open a browser and navigate to ```localhost:8888```, which will connect you to Jupiter notebook
 
 # Extra
 ### Comprehensive how-tos for port forwarding magic
