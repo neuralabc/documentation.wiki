@@ -37,7 +37,7 @@ When you are finished, find the running process id in your local computer (linux
 
 Then kill your remote jupyter kernel by (if you logged out) logging back in, re-opening the tmux session, and typing ```ctrl-c ctrl-c```
 
-### You can now open a browser and navigate to ```localhost:8888```, which will connect you
+### You can now open a browser and navigate to ```localhost:8888```, which will connect you to Jupiter notebook
 
 # Extra
 ### Comprehensive how-tos for port forwarding magic
