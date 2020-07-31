@@ -48,14 +48,22 @@ https://www.blopig.com/blog/2018/03/running-jupyter-notebook-on-a-remote-server-
 This allows you to only type in "ssh your-alias"
 
 On Linux: 
+
 Open a new terminal.
+
 Create and edit a new config file in ```/.ssh``` by typing the command ```nano ~/.ssh/config```
+
 In that file, type the following:
-`Host alias` (Here type any alias name that is easy to remember, will be using this to ssh)
-`HostName` neuralabccs01
-`User yourusename` (type your username)
+
+`Host "alias"` (Here type any alias name that is easy to remember, will be using this to ssh)
+
+`HostName neuralabccs01`
+
+`User "yourusename"` (type your username)
+
 `Port 22`
-Save the file and exit. Now you can use `ssh alias` to connect. 
+
+Save the file and exit. Now you can use `ssh "alias"` to connect. 
 
 
 Here is how the file should look:
