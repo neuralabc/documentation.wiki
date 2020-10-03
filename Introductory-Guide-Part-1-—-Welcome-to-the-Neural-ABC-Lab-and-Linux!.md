@@ -164,3 +164,5 @@ b. To create a new file (similar to touch mentioned earlier) = ``mkdir FILE_NAME
 **_What is Jupiter Notebook?_**
 
 One can think of Jupiter notebook as a platform for running Python code. Where does the script in Python code live? It’s saved on my computer on my root folder. Files are organized in a hierarchical structure (like roots of a tree). The biggest structure is known as the root. However, one can also file save as wherever you want (creating other paths to get to all your stored data).
+
+Want to get more infomation about Python? We've got you covered! Please be sure to check out our CrashCourse on Part 2 of the Guide!
