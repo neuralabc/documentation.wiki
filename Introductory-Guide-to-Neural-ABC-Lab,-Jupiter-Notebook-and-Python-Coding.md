@@ -169,7 +169,7 @@ One can think of Jupiter notebook as a platform for running Python code. Where d
 
 Python is a computer language that is HIGHLY useful both in computer science and computation neuroscience. The following will provide an introduction to some of the basics of Python. 
 
-Ch. 1: Hello World
+*Part. 1: Hello World*
 
 To print a script, write: print(“Hello World”)
 
@@ -177,7 +177,8 @@ The main idea of Python is that it is a language. Hence, one must know the basic
 
 How to write a basic program: To draw a shape:	print(“           |”)
 							print(“          /|”)
-NOTE: The computer executes each code in order. Hence, must be careful!
+
+NOTE: The computer executes each code **in order**. **Hence, must be careful**!
 
 Variables: Container to store information (either script or number). 
 
@@ -215,7 +216,7 @@ Another form = numbers. To store numbers in a variable, you don’t need quotati
 
 Boolian numbers = 0 or 1. Namely, TRUE or FALSE information. 
 
-i.e. is_male = TRUE or FALSE
+i.e. is_male = ``TRUE`` or ``FALSE``
 Working with strings in Python: 
 
 print(“hello world”).
@@ -227,16 +228,17 @@ To add a backslash = print(“hello\world”)
 To add a specific punctuation mark (i.e. “) = print(“hello\”world””)
 
 In addition, can create a string variable:
+
 Phrase = “I can’t get”
 print(phrase)
 
-This would give you “I can’t get”. 
+This would give you ``“I can’t get”``. 
 
 But can also add other information through a process known as concatenation = adding (upending) details to your script.
 
-i.e. print(phrase + “ no satisfaction”)
+i.e. ``print(phrase + “ no satisfaction”)``
 
-There you go; you’re now both a pro at typing strings as well as at typing rock lyrics from the 60s.
+There you go! You’re now both a pro at typing strings as well as at typing rock lyrics from the 60s.
 
 Can also use functions (a code that performs a task for us). i.e. to modify a string and to give information for us. 
 
@@ -328,20 +330,21 @@ Say that we now want all prime numbers within this range:
 Begin = int(input("Enter number"))
 End = int(input("Enter end number"))
 
-for i in range(Begin, End): 
+``for i in range(Begin, End):``
 
-for i > 1: 
+``for i > 1: 
        for n in range(2, End): 
            if (val % n) == 0: 
-               break
-       else: 
-           print(val)
-Another fun example (with MadLibs)
+               break``
+      `` else: 
+           ``print(val)``
 
-Print(“Roses are red”)
+**Another fun example (with MadLibs)**
+
+``Print(“Roses are red”)
 Print(“Violets are blue”)
 Print(“I love tapioca pudding”)
-Print(“I may or may not be in my late eighties”)
+Print(“I may or may not be in my late eighties”)``
 
 Say that we want to switch things up a bit:
 Adjective = input(“Enter a colour”)
