@@ -1,4 +1,4 @@
-**Chapter 2: What is Python? How do I use it?**
+**Chapter 2: What is 'Python'? How do I use it?**
 
 Python is a computer language that is HIGHLY useful both in computer science and computation neuroscience. The following will provide an introduction to some of the basics of Python. 
 
@@ -6,30 +6,40 @@ Please be free to use this guide as a working model; a kind of book that CAN and
 
 *Part. 1: Hello World*
 
-To print a script, write: print(“Hello World”)
+With that, let's begin. Say that you want to print text, or in computing language, a script.
 
-The main idea of Python is that it is a language. Hence, one must know the basics in order to use the coding programs to instructions! More code = more complex the task.
+To print a script, write: `print(“Hello World”)`
 
-How to write a basic program: To draw a shape:	print(“           |”)
+The main idea of Python is that it is a **language**. Hence, one must know the basics in order to **use the coding programs**! The more code there is, the more complex the task.
+
+_**Part 2: How to write a basic program**_
+
+ To draw a shape:	print(“           |”)
 							print(“          /|”)
 
 NOTE: The computer executes each code **in order**. **Hence, must be careful**!
 
-Variables: Container to store information (either script or number). 
 
-Using a container makes it much easier to store information and manage them.
+_**Part 3: Variables**_ 
 
-To use a variable, let’s say that we have a text. Running it gives us:
+In computer science lingo, a variable is a container to store information (either a script or a number). Just as y = mx +by + c reflects more than letters, variables here also carry a greater meaning (only now can be words or numbers, or EVEN BRAIN VOXELS!!!!)
 
-i.e. print(“To be or not to be, ”)
-      print(“that is the question.”)
-      print(“To die to sleep no more,”)
-      print(“to sleep perchance to dream.”)
+Using a container (variable) makes it much easier to store information and manage them.
 
-But say that one wanted to play a game of MadLibs where they wanted to change a word in the story. i.e. ‘be’. One could manually always change the word. Or, one could change the word ‘be’ to a variable; doing so makes the task faster and more precise:
+To apply the concept of a variable, let’s say that we have a text. Running it gives us:
 
-character_word (underscore is preferred in python for variable names) = “be”
-second_word = “sleep”
+i.e. ``print(“To be or not to be, ”)``
+     `` print(“that is the question.”)``
+     `` print(“To die to sleep no more,”)``
+      ``print(“to sleep perchance to dream.”)``
+
+But say that one wanted to **play a game of MadLibs** where they wanted to change a word in the story (e.g., ‘be’). 
+One could manually always change the word... or, one could change the word ‘be’ to a variable; doing so makes the task faster and more precise.
+
+To do so, let's define the variables `character_word` and `second_word`
+
+`character_word (underscore is preferred in python for variable names) = “be”`
+`second_word = “sleep”`
 
 We can now replace the variable inside of the statement. How?
 
