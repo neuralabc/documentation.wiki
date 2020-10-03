@@ -2,6 +2,8 @@
 
 Python is a computer language that is HIGHLY useful both in computer science and computation neuroscience. The following will provide an introduction to some of the basics of Python. 
 
+Please be free to use this guide as a working model; a kind of book that CAN and SHOULD be updated as time goes on and more details are brought to the table. Also note that while there are several parts to this section, like the chapters of a book, you can scroll to whichever section YOU NEED (yes, you!) to be able to brush up on a basic concept as you code (or debug) your way through computer code.
+
 *Part. 1: Hello World*
 
 To print a script, write: print(“Hello World”)
