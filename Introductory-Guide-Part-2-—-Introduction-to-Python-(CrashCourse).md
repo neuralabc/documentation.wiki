@@ -554,7 +554,7 @@ We can even have a more complicated situation by adding other conditions:
 
 The idea is that **if certain** conditions are met (**TRUE**), one outcome will occur; if other conditions are met, another outcome will occur (think of this as a probability tree).
 
-**In Python, if statements can be defined by our friends, the **Boolian variables**.** Remember: True = 0, False = 1. 
+**In Python, if statements can be defined by our friends, the **Boolian variables**.** Remember: True = 1, False = 0. 
 
 For instance:
 
