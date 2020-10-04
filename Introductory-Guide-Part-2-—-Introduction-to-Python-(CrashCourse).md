@@ -35,9 +35,9 @@ i.e.
 
 `` print(“that is the question.”)``
 
-`` print(“To die to sleep no more,”)``
+`` print(“To die, to sleep, no more...”)``
 
-``print(“to sleep perchance to dream.”)``
+``print(“aye, there's the rub.”)``
 
 But say that one wanted to **play a game of MadLibs** where they wanted to change a word in the story (e.g., ‘be’). 
 One could manually always change the word... or, one could change the word ‘be’ to a variable; doing so makes the task faster and more precise.
