@@ -8,7 +8,7 @@ _***Part. 1: Hello World***_
 
 With that, let's begin. Say that you want to print text, or in computing language, a script.
 
-To print a script, write: `print(“Hello World”)`
+To print a script, write and control enter: `print(“Hello World”)`
 
 The main idea of Python is that it is a **language**. Hence, one must know the basics in order to **use the coding programs**! The more code there is, the more complex the task.
 
