@@ -164,34 +164,36 @@ _**If NOTHING is there, you get an error response.**_
 
 _**Part 6: WORKING WITH NUMBERS AND FUNCTIONS, using MATH!**_
 
-Operation = print(#)
+One can use decimals and basic arithmetic in Python automatically. 
 
-Can also do decimals and basic arithmetic. To make more complex mathematical operations, can use BEDMAS. 
+To make more complex mathematical statements, PYTHON WORKS USING BEDMAS RULES (Brackets, Exponents, Division, Multiplication, Addition, Subtraction). 
 
-Another cool operation for the remainder = 
+But there are also some interesting tricks:
 
-print (10 % 3). 
+``print (10 % 3)``
 
-This gives the remainder of the division of 3 into 10. 
+**This gives the remainder of the division of 3 into 10. **
 
-Can also define a variable. i.e num = 5
+Can also define a variable. ``num = 5``
 
-To convert into a string = print(str(num)). 
+To convert into a string, 
 
-Can also use functions. The most common will follow. 
+``print(str(num))``
 
-1. 1)	print(abs(num)). For absolute number.
-2. 2)	Print(pow(3,2)) = 3 to the power of 2. 
-3. 3)	Print(max(4,6)) = tells you the higher number.
-4. 4)	Print(min(4,8)) = gives the lowest number.
-5. 5)	Print(round(3.7)) = rounds the number. 
-6. 6)	from math import* = Used for more complicated mathematics. (all of these functions are also available by importing [numpy](https://numpy.org/), which deals more effectively with multidimensional data)
+**Can also use functions!!! The most common are: **
+
+1. ``print(abs(num))``. Gives the absolute number.
+2. ``Print(pow(3,2))`` = 3 to the power of 2. 
+3. ``Print(max(4,6))`` = tells you the higher number.
+4. ``Print(min(4,8))`` = gives the lowest number.
+5. ``Print(round(3.7))`` = rounds the number. 
+6. ``from math import`` = Used for more complicated mathematics. (all of these functions are also available by importing [numpy](https://numpy.org/), which deals more effectively with multidimensional data)
+
     * a.	print(floor(3.7) = takes the lowest number
     * b.	print(ceil(3.7) =  takes the highest number
-    * 7)	print(sqrt(36)) = square root functions
-*More math functions on Python. 
+7. ``print(sqrt(number))`` = This is the square root function
 
-Getting input from users: 
+_**Part 7: Getting input from users: **_
 
 Input(ADD USER PROMPT; information used to access the info) i.e. “Enter your name: “)
 Can use this as a variable. i.e. name = input(name)
