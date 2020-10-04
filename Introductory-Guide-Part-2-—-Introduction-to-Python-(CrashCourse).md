@@ -451,7 +451,7 @@ i.e.
 
 The above is a group of tuples. 
 
-_**Part 12: Intermediate Functions **_
+_****Part 12: Intermediate Functions ****_
 
 Collection of code to perform a task = definition. 
 Helps to organize code more easily. 
@@ -464,7 +464,7 @@ i.e. def (the key statement).
 	 
            ``print(“Hello world”)``
 
-**MUST BE INDENTED**
+******MUST BE INDENTED TO WORK!!!!******
 
 For the function to work, we need to call it. When one writes “sayhi”, **the program functions**!
 
@@ -487,113 +487,143 @@ We can even use more parameters:
 **Note: Whenever one needs to add more details, be sure to create more functions.**
 
 
-_**Part 13: The RETURN Statement**_
+_******Part 13: The RETURN Statement******_
 
 Recall that python functions are a collection of code used for a particular task.  To perform the task, we can call a function. Usually, we just call it. But sometimes we want information ack from the function; hence, we want not only an execution of the task, but also a communication of what occurred. This is what return does; it returns information from a function. 
 
 Say we want to **cube** a number. 
 
-To create a function to cube a number, we would write:
+To create a function to cube a number, we might thing we should write:
 
 ``Def cube(num): ``
-	``num*num*num``
+
+	``num * num * num``
 
 ``cube(3)``
 
-**But, if we run it, nothing HAPPENS! **
+****But, if we run it, nothing HAPPENS!!!****
 
-In fact, the cube function doesn’t do anything tey. It doesn’t work even if you write out the function. 
+In fact, the cube function doesn’t do anything. It doesn’t work even if you write out the function. 
 
-To get around this, we need to add a statement:
+To get around this, we need to add a **return** statement:
 
-Def cube(num): 
-	Return num*num*num
+`Def cube(num): `
 
-Print(cube(3))
+	`Return num*num*num`
 
-Now it works! Can do this with any number. This is the basic idea of the return statement – it’s used to return a value to the caller. 
+`Print(cube(3))`
 
-Now say that we set a result = cube(4). This stores the value that is returned. 
-Hence, return statement can be useful for getting information from a function. 
+Now it works! 
 
-Hence, the print(cube(4))) has 4 as a parameter; the return function gives us the value of this function. 
+Can do this with any number. 
 
-Note: CANNOT PUT CODE AFTER THE RETURN STATEMENT. The function ends there. 
+**This is the basic idea of the return statement – it’s used to return a value to the caller. **
 
-IF STATEMENTS
+Now say that we set a result = cube(4). **This stores the value that is returned**. 
 
-Useful to execute a code when certain conditions are true and to execute another statement when those conditions do not hold. Helps to respond to data. If statements are used throughout everyday life; they are conditional situations. 
+Hence, **return statement can be useful for getting information from a function**. 
 
-Say for instance we have the following case:
+Note that the print(cube(4)) has **4** as a parameter; the return function **gives** us **the **value** of this function. **
 
-I am at a restaurant.
-If I want to eat meat
-	I order steak
-Otherwise, I order a salad. 
+CANNOT PUT CODE **AFTER** THE RETURN STATEMENT. The function ends there. 
 
-This is an if statement, but also provides another situation if the condition is not met. We can even have a more complicated situation by adding other conditions. 
+_****Part 14: IF STATEMENTS/LOOPS****_
 
-I am at a restaurant.
-If I want to eat meat
-	I order steak
-Otherwise, if I want pasta
-	I order penne alfredo
-Otherwise
-I order a salad. 
-The idea is that if certain conditions are met (TRUE), an individual will do certain things; if other conditions are met, an individual will do other things. 
+Useful to execute a code when certain conditions are **true** and to **execute another statement** when **those conditions are not met**. Helps us to respond to data. 
 
-In Python, if statements can be defined by Boolian variables. 
+**If statements are used throughout everyday life; they are conditional situations. **
 
-i.e. is_male = True
+Say for instance we have the following case from this very iffy poem:
 
-if is_male:
-	print(“You are male”)
+**"I am at a restaurant.**
+**If I want to eat meat**
+**I order steak**
+**Otherwise, I order a salad."**
 
-But! If you change is_male = False, then nothing is printed. 
+This is an **_if_** statement, **but** also provides another situation **if the condition is not met**. 
 
-Say that there’s another situation. Well, one can develop a code that works along the lines of this: 
+We can even have a more complicated situation by adding other conditions:
 
-i.e. is_male = True
+**I am at a restaurant.**
+**If I want to eat meat**
+**I order steak**
+**Otherwise, if I want pasta**
+	**I order penne alfredo**
+**Otherwise**
+**I order a salad. **
 
-if is_male:
-	print(“You are male”)
-else:
-	print(“You are not a male”)
+The idea is that **if certain** conditions are met (**TRUE**), one outcome will occur; if other conditions are met, another outcome will occur (think of this as a probability tree).
 
-TADAH! Note: you can make these situations quite complex. 
-
-Say we add another variable. i.e. is_tall = True
-Here, we learn about the almighty difference between AND and OR. Or = only one of the criteria is met. AND = BOTH criteria are met. 
+**In Python, if statements can be defined by our friends, the **Boolian variables**.** Remember: True = 0, False = 1. 
 
 For instance:
 
-is_male = True
+```is_male = True```
+
+```if is_male:```
+            
+             `print(“You are male”)```
+
+But! If you _**change**_ **is_male = False**, then **_nothing** is printed_. 
+
+Say that there’s another situation. One can develop a code that works along the lines of something like this: 
+
+`is_male = True`
+
+`if is_male:`
+	`print(“You are male”)`
+`else:`
+	`print(“You are not a male”)`
+
+TADAH! Notice that you can make these situations **quite complex**. 
+
+* Say we add another variable. 
+
 is_tall = True
 
-if is_male or is_tall:
-	print(“You are male or tall or both”)
-else:
-	print(“You are neither a male not tall”)
+Here, we learn about the almighty difference between AND and OR and is based on ** the branch of mathematics called LOGIC**:
+
+1. Or = only one of the criteria is met. 
+
+2. AND = BOTH criteria are met. 
+
+For instance:
+
+`is_male = True`
+`is_tall = True`
+
+`if is_male or is_tall:`
+	`print(“You are male or tall or both”)`
+`else:`
+	`print(“You are neither a male not tall”)`
 
 As you adjust the variables (Boolians) above, we can get different responses. 
 
-But say that we want to add in more condiditons. What would one do?
+**SPECIAL CASE**
 
-is_male = True
-is_tall = True
+But say that we want to **add in more conditions**. What would one do?
 
-if is_male or is_tall:
-	print(“You are male or tall or both”)
-elif (stands for else if) is_male and not(is_tall):
-	print(“You are a short male”)
-elift is not(is_male) and is_tall:
-print(“You are a tall non-male”)
-else:
-	print(“You are neither a male not tall”)
+`is_male = True`
+`is_tall = True`
 
-This now covers all situations! And you can now have fun adjusting the two conditions avbive to obtain different responses. 
+`if is_male or is_tall:`
+	`print(“You are male or tall or both”)`
+`elif (stands for else if) is_male and not(is_tall):`
+	`print(“You are a short male”)`
+`elift is not(is_male) and is_tall:`
+`print(“You are a tall non-male”)`
+`else:`
+	`print(“You are neither a male not tall”)`
 
-These are for simple Boolians, but we can also do this using something known as comparison operators. This is useful to compare numbers or strings. 
+This now covers all situations! 
+
+And you can now have fun adjusting the two conditions avbive to obtain different responses. 
+
+_**Part 15: Even MORE complex situations using Boolians!**_
+
+These are for _**simple Boolians**_, but we can also do this using something known as **comparison operators**. 
+
+This is useful to compare numbers or strings. 
 
 Say we wish to create a function that takes the parameters we gave to determine what the largest number is. 
 
