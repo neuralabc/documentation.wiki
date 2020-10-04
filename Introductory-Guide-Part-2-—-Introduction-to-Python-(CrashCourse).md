@@ -65,7 +65,7 @@ i.e.
 
 `print(“To ” + character_word + “or not to ” + character_word + “, ”)`
 
-**Part 4: NUMB3RS**
+_**Part 4: NUMB3RS**_
 
 So far, we have been working with strings; this is simply plain text. 
 
