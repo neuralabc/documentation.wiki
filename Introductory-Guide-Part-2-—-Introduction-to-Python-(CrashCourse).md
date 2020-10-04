@@ -646,7 +646,7 @@ These are for _**simple Boolians**_, but we can also do this using something kno
 
 This is useful to compare numbers or strings. 
 
-Say we wish to create a function that takes the parameters we gave to determine what the largest number is. 
+Say we wish to create a function that takes the parameters we gave, to determine what the largest number is. 
 
 `Def max_num (num_1, num_2, num_3): `
 
@@ -660,117 +660,177 @@ Say we wish to create a function that takes the parameters we gave to determine 
 
             `else`:
 
-	          `return(num_3)`
+                   `return(num_3)`
 
 `print(max_num(3, 4, 5))`
 
-This would give us 5 as a response. These comparisons are useful for if statemetns in numbers. But can also work for strings or Boolians. 
+This would give us 5 as a response. These comparisons are useful for if statements using numbers. 
 
-Notice the term >= is a comparison operator, used to define our comparison. 
+But can also work for strings or Boolians. 
+
+Notice the term **>=** is a comparison operator, used to define our comparison. 
 
 Other operators: 
 
-== means equivalent
-!= means not equal
-> Means greater than
-< less than
->= greater than or equal to
-<= less than or equal to
+* == means equivalent
+* != means not equal
+* > Means greater than
+* < less than
+* >= greater than or equal to
+* <= less than or equal to
 
-These are extremely useful!
+_**These are VERY useful!**_
 
- New example: How to build a more complicated calculator
+_**Part 16: Building a Calculator Using If statements and Operators**_
 
 Say we want to create a calculator that can add, multiply, divide and subtract. 
 
-num1 = input(“Enter first number”)
+`num1 = input(“Enter first number”)`
 
-Whatever the user enters, we want to convert it into a number. Usually, this is a string. Hence, we want it to be a number. 
+Whatever the user enters, we want to convert it into a number. Usually, this is a string. But here, we want it to be a number. 
 
-So: we want to convert this into a number, with an operator. 
+To convert this into a number, we use an operator. 
 
-num1 = float(input(“Enter first number: ”))
-op = input(“Enter operator: ”))
-num1 = float(input(“Enter second number: ”))
+`num1 = float(input(“Enter first number: ”))`
 
-Need to now figure out the operator.
+`op = input(“Enter operator: ”))`
 
-If op == “+”:
-	Print(num1 + num2)
-elif op == “-”:
-	Print(num1 - num2)
-elif op == “/”:
-	Print(num1 / num2)
-elif op == “*”:
-	Print(num1 * num2)
-else:
-	print(“Invalid operator”)
+`num1 = float(input(“Enter second number: ”))`
 
-Then run! There you have it, a mini-calculator. 
+Now, let's think about the operator...well, one way to do this is by typing:
+
+`If op == “+”:`
+
+	`Print(num1 + num2)`
+
+`elif op == “-”:`
+
+	`Print(num1 - num2)`
+
+`elif op == “/”:`
+
+	`Print(num1 / num2)`
+
+`elif op == “*”:`
+
+	`Print(num1 * num2)`
+
+`else:`
+	`print(“Invalid operator”)`
+
+Then run! 
+
+_There you have it, a mini-calculator_. 
+
+Part 17: Using Dictionaries in Python
 
 Dictionaries in Python: these are special storage places where one can store key-value pairs. One can then refer to information by its key. 
 
 Say that we want to convert a three digit month name into a full month name. 
 
-monthConversion = {
-“Jan”: “Janurary”, 
-“Feb”: “February”,
-“Mar”: “March”,
-“Apr”: “April”,
-“May”: “May”, 
-“Jun”: “June”,
-“Jul”: “July”,
-“Aug”: “August”,
-“Sep”: “September”,
-“Oct”: “October”,
-“Nov”: “November”,
-“Dec”: “December”,
-}
+`monthConversion = {`
+`“Jan”: “Janurary”, `
+
+`“Feb”: “February”,`
+
+`“Mar”: “March”,`
+
+`“Apr”: “April”,`
+
+`“May”: “May”, `
+
+`“Jun”: “June”,`
+
+`“Jul”: “July”,`
+
+`“Aug”: “August”,`
+
+`“Sep”: “September”,`
+
+`“Oct”: “October”,`
+
+`“Nov”: “November”,`
+
+`“Dec”: “December”,`
+
+`}`
 
 These are each keys with values. Now, can access via:
-Print(monthConversion([“Nov”]))
 
-Or: print(monthConversion.get(“Dec”))
+`Print(monthConversion([“Nov”]))`
 
-    * •	Keys can also be NUMBERS! Just use numbers instead of strings for the key.
+Or: 
 
-WHILE Loops: This is a loop that repeats itself and allows one to repeat a code multiple times. 
+`print(monthConversion.get(“Dec”))`
+
+* Keys can also be NUMBERS! Just use numbers instead of strings for the key.
+
+_**Part 17: WHILE-Loops **_ 
+**THIS IS ONE OF THE MOST IMPORTANT PARTS THAT IS REQUIRED FOR NEUROIMAGING ANALYSES (it's just incredibly useful)**
+
+A 'While' loop is a code that repeats itself. It is useful as it allows one to repeat a code **multiple times**. 
 
 Can specify a few lines of code until a situation is false. The basic example is as follows:
 
-i = 1
-while i <= 10:
-	print(i)
-i +=1 (means add 1 to i)
-print(“done with loop”)
+`i = 1`
 
-So, while loops therefore are loops that repeat themselves until the condition is fully matched (namely, until the condition is not true); the condition is examined and performed until the value of i = 10.  
+`while i <= 10:`
+
+	`print(i)`
+
+`i +=1 (means add 1 to i)`
+
+`print(“loop finished”)`
+
+NOTICE: 'while' loops **WILL** repeat themselves **until the condition is fully matched** (namely, until the condition is **not true**); the condition is examined and performed until the value of i = 10.  
+
+_**Part 18: While Loops in Practice**_
 
 Say we want to create a guessing game. We have a secret word that the user wants to interact with until he/she can guess the word. We want the user to guess the word until they get it right. 
 
-Secret_word = “cat”
-Guess = “”
-Guess_count = 0
-Guess_limit = 3
-Out_of_guesses = False
+`Secret_word = “cat”`
 
-While Guess != Secret_word and not(out_of_guesses):
-	If Guess_count < Guess_limit:
-		Guess = input(“Enter guess: “)
-		Guess_count +=1
-	Else: 
-		Out_of_guesses = True
-If out_of_guesses:
-	Print(“Sorry, that’s not correct. Game over”)
-Else:
-Print(“You win!”)
+`Guess = “”`
 
-Say that we want to set a limit to the number of trials. To do so, we want to count the number of times the user has guessed. 
+`Guess_count = 0`
+
+`Guess_limit = 3`
+
+`Out_of_guesses = False`
+
+`While Guess != Secret_word and not(out_of_guesses):`
+
+	`If Guess_count < Guess_limit:`
+
+		`Guess = input(“Enter guess: “)`
+
+		`Guess_count +=1`
+
+	`Else: `
+
+		`Out_of_guesses = True`
+
+`If out_of_guesses:`
+
+	`Print(“Game over”)`
+
+`Else:`
+
+`Print(“You win!”)`
+
+Say that we want to set a limit to the number of trials; **that's where the guess limit comes into the code**.
 
 And there you have it, a fun way to integrate all that we’ve just learned about while loops, with variables and if statements!
-Notice however the logic of the game, you have your information (the variables) from which you create a statement that will be looped (the game). But we use if /else statements to limit both the number of trials and the outcome message that the participant obtains. 
 
-FOR loops: These are special types of loops. Allows us to loop over different collection in Python for discrete variables (i.e. letters or series of numbers). 
+Notice however the logic of the game, you have your information (the variables) from which you create a statement that will be looped (the game). 
+
+**But we use if /else statements to limit both the number of trials and the outcome message that the participant obtains. **
+
+_**Part 18: FOR LOOPS**_ **THESE ARE AS IMPORTANT AS WHILE LOOPS**!
+
+FOR loops are special types of loops. 
+
+They allow us to loop over different collection in Python for **discrete variables** (i.e. letters or series of numbers). 
 
 i.e. 
 for variable in “longer word”:
