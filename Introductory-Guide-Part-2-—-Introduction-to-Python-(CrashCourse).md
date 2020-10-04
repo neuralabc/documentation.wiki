@@ -620,18 +620,19 @@ But say that we want to **add in more conditions**. What would one do?
 
 `if is_male or is_tall:`
 
-	INDENT: `print(“You are male or tall or both”)`
+        `print(“You are male or tall or both”)`
 
 `elif (stands for else if) is_male and not(is_tall):`
 
-	INDENT: `print(“You are a short male”)`
+	`print(“You are a short male”)`
 
 `elift is not(is_male) and is_tall:`
 
 `print(“You are a tall non-male”)`
 
 `else:`
-	INDENT: `print(“You are neither a male not tall”)`
+
+          `print(“You are neither a male not tall”)`
 
 This now covers all situations! 
 
@@ -649,17 +650,17 @@ Say we wish to create a function that takes the parameters we gave to determine 
 
 `Def max_num (num_1, num_2, num_3): `
 
-	INDENT1 `If num_1 >= num_1 and num_1 >= num_3:`
+	`If num_1 >= num_1 and num_1 >= num_3:`
 
-		INDENT AGAIN `return (num_1)`
+	          `return (num_1)`
 
-	INDENT1 `elif num_2 >= num_1 and num_2 >= num_3:`
+         `elif num_2 >= num_1 and num_2 >= num_3:`
 
 `return (num_2)`
 
-	INDENT1 `else`:
+            `else`:
 
-		INDENT 2 `return(num_3)`
+	          `return(num_3)`
 
 `print(max_num(3, 4, 5))`
 
