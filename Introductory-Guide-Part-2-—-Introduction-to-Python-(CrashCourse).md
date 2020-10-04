@@ -49,17 +49,23 @@ To do so, let's define the variables `character_word` and `second_word`
 
 We can now replace the variable inside of the statement. How?
 
-print(“To ” + character_word + “or not to ” + character_word + “, ”)
+`print(“To ” + character_word + “or not to ” + character_word + “, ”)`
 
 There you have it! So we have the text + the value of our variable that can be directly edited; altogether making our game of MadLibs possible. Notice the small spacings and the quotes of the comma, however, to ensure that the script can be fully defined. 
 
-If you need to store different information after, just change the value inside of the variable. 
+If you need to store different information after, **just change the value inside of the variable**. 
 
 i.e. 
-character_word = “be”
-print(“To ” + character_word + “or not to ” + character_word + “, ”)
-character_word = “cry”
-print(“To ” + character_word + “or not to ” + character_word + “, ”)
+
+`character_word = “be”`
+
+`print(“To ” + character_word + “or not to ” + character_word + “, ”)`
+
+`character_word = “cry”`
+
+`print(“To ” + character_word + “or not to ” + character_word + “, ”)`
+
+**Part 4: NUMB3RS**
 
 So far, we have been working with strings; this is simply plain text. 
 
