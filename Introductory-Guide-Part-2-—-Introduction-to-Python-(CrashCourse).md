@@ -30,10 +30,11 @@ Using a container (variable) makes it much easier to store information and manag
 
 To apply the concept of a variable, let’s say that we have a text. Running it gives us:
 
-i.e. ``print(“To be or not to be, ”)``
-     `` print(“that is the question.”)``
-     `` print(“To die to sleep no more,”)``
-      ``print(“to sleep perchance to dream.”)``
+i.e. 
+``print(“To be or not to be, ”)``
+`` print(“that is the question.”)``
+`` print(“To die to sleep no more,”)``
+``print(“to sleep perchance to dream.”)``
 
 But say that one wanted to **play a game of MadLibs** where they wanted to change a word in the story (e.g., ‘be’). 
 One could manually always change the word... or, one could change the word ‘be’ to a variable; doing so makes the task faster and more precise.
