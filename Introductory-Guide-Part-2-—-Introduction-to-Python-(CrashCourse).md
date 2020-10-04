@@ -451,7 +451,7 @@ i.e.
 
 The above is a group of tuples. 
 
-_****Part 12: Intermediate Functions ****_
+_**Part 12: Intermediate Functions**_
 
 Collection of code to perform a task = definition. 
 Helps to organize code more easily. 
