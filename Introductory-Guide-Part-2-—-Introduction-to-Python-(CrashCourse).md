@@ -71,55 +71,102 @@ So far, we have been working with strings; this is simply plain text.
 
 Another form = numbers. To store numbers in a variable, you don’t need quotation marks. Can use whole or decimal numbers. 
 
-Boolian numbers = 0 or 1. Namely, TRUE or FALSE information. 
+**ONE VERY IMPORTANT CONCEPT IS THAT OF A BOOLIAN! **
 
-i.e. is_male = ``TRUE`` or ``FALSE``
-Working with strings in Python: 
+Boolian numbers = **0** or **1**. 
 
-print(“hello world”).
+Namely, TRUE or FALSE information. 
 
-But say that you wanted to have this on two different lines: 
-print(“hello\nworld”)
+i.e. 
 
-To add a backslash = print(“hello\world”)
-To add a specific punctuation mark (i.e. “) = print(“hello\”world””)
+`is_male` = ``TRUE`` or ``FALSE``
 
-In addition, can create a string variable:
+_Say that we want to work with strings in Python:_
 
-Phrase = “I can’t get”
-print(phrase)
+`print(“hello world”)`
 
-This would give you ``“I can’t get”``. 
+But, say that you wanted to have this on two different lines: 
 
-But can also add other information through a process known as concatenation = adding (upending) details to your script.
+To do so: 
 
-i.e. ``print(phrase + “ no satisfaction”)``
+``print(“hello\nworld”)``
 
-There you go! You’re now both a pro at typing strings as well as at typing rock lyrics from the 60s.
+To add a backslash: 
 
-Can also use functions (a code that performs a task for us). i.e. to modify a string and to give information for us. 
+``print(“hello\world”)``
 
-To have all strings in lower case: print(phrase.lower())
-Similarly to upper case: print(Phrase.upper())
-To check whether all the strings are upper or lower = print(phrase.isupper())
+To add a specific punctuation mark (i.e. “"), write 
 
-To do both at once: 
-print(phrase.upper().isupper())
+`print(“hello\”world””)`
 
-To figure out the length of the string: print(len(phrase))
-To get individual characters in a string: print(phrase[0]). 
+BUT!!! One of the coolest thing is that we can create a string variable:
 
-NOTE: STRINGS BEGIN AT ZERO in Python. 
+``Phrase = “I can’t get”``
 
-Another function: print(phrase.index(PARAMETER = value of a function i.e. “can”).If nothing is there, you get an error response.
+``print(phrase)``
 
-Print(phrase.replace(“can’t”, “can”))
-This last function directly replaces one word with another. 
+This would give you:  ``“I can’t get”``
 
-Working with numbers – WHERE THE WORK BEGINS!
+**But** we can also add other information through a process known as _**concatenation**_ = adding details to your script.
+
+i.e. 
+
+``print (phrase + “ no satisfaction”)`` 
+
+** TADAH! You’re now both a pro at typing strings as well as at typing rock lyrics from the 1960s**.
+
+_**Part V: Functions**_
+
+Functions, in a phrase, are amazing.
+
+A function is a code that performs a task for us. For example, a function can be used to modify a string and provide us with information. 
+
+The most basic function is used for strings:
+
+1. To have all strings in lower case: 
+
+``print(phrase.lower())``
+
+2. Similarly to upper case: 
+
+``print(Phrase.upper())``
+
+
+3. To check whether all the strings are upper or lower, use:  
+
+``print(phrase.isupper())``
+
+4. To do both at once: 
+
+``print(phrase.upper().isupper())``
+
+5. To figure out the length of the string 
+
+``print(len(phrase))``
+
+6. To get individual characters in a string, use
+
+``print(phrase[0])``
+
+_**NOTE: STRINGS BEGIN AT ZERO in Python**_. 
+
+7. Another function for the length: 
+
+``print(phrase.index(PARAMETER)``
+
+A parameter, is a value of a function (i.e. “can”).
+
+_**If NOTHING is there, you get an error response.**_
+
+8. Print(phrase.replace(“can’t”, “can”))
+
+**This last function directly replaces one word with another. **
+
+_**Part 6: WORKING WITH NUMBERS AND FUNCTIONS, using MATH!**_
 
 Operation = print(#)
- Can also do decimals and basic arithmetic. To make more complex mathematical operations, can use BEDMAS. 
+
+Can also do decimals and basic arithmetic. To make more complex mathematical operations, can use BEDMAS. 
 
 Another cool operation for the remainder = 
 
