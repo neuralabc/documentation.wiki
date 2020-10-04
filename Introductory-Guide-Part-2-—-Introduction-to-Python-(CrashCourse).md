@@ -527,7 +527,7 @@ Note that the print(cube(4)) has **4** as a parameter; the return function **giv
 
 CANNOT PUT CODE **AFTER** THE RETURN STATEMENT. The function ends there. 
 
-_****Part 14: IF STATEMENTS/LOOPS****_
+_****Part 14 A: IF STATEMENTS/LOOPS****_
 
 Useful to execute a code when certain conditions are **true** and to **execute another statement** when **those conditions are not met**. Helps us to respond to data. 
 
@@ -562,24 +562,31 @@ For instance:
 
 ```if is_male:```
             
-             `print(“You are male”)```
+       ``print(“You are male”)``
 
-But! If you _**change**_ **is_male = False**, then **_nothing** is printed_. 
+But! If you _**change**_ **is_male = False**, then _**nothing**_ is printed. 
 
 Say that there’s another situation. One can develop a code that works along the lines of something like this: 
 
 `is_male = True`
 
+
 `if is_male:`
+
 	`print(“You are male”)`
+
 `else:`
+
 	`print(“You are not a male”)`
+
 
 TADAH! Notice that you can make these situations **quite complex**. 
 
-* Say we add another variable. 
+_**Part 14 B**_ _**SIDE TANGENT!!!**_
 
-is_tall = True
+* Now, say we decide to add **another** **variable**. 
+
+`is_tall = True`
 
 Here, we learn about the almighty difference between AND and OR and is based on ** the branch of mathematics called LOGIC**:
 
@@ -590,11 +597,15 @@ Here, we learn about the almighty difference between AND and OR and is based on 
 For instance:
 
 `is_male = True`
+
 `is_tall = True`
 
 `if is_male or is_tall:`
+
 	`print(“You are male or tall or both”)`
+
 `else:`
+
 	`print(“You are neither a male not tall”)`
 
 As you adjust the variables (Boolians) above, we can get different responses. 
@@ -604,22 +615,31 @@ As you adjust the variables (Boolians) above, we can get different responses.
 But say that we want to **add in more conditions**. What would one do?
 
 `is_male = True`
+
 `is_tall = True`
 
 `if is_male or is_tall:`
-	`print(“You are male or tall or both”)`
+
+	INDENT: `print(“You are male or tall or both”)`
+
 `elif (stands for else if) is_male and not(is_tall):`
-	`print(“You are a short male”)`
+
+	INDENT: `print(“You are a short male”)`
+
 `elift is not(is_male) and is_tall:`
+
 `print(“You are a tall non-male”)`
+
 `else:`
-	`print(“You are neither a male not tall”)`
+	INDENT: `print(“You are neither a male not tall”)`
 
 This now covers all situations! 
 
 And you can now have fun adjusting the two conditions avbive to obtain different responses. 
 
+
 _**Part 15: Even MORE complex situations using Boolians!**_
+
 
 These are for _**simple Boolians**_, but we can also do this using something known as **comparison operators**. 
 
@@ -627,14 +647,21 @@ This is useful to compare numbers or strings.
 
 Say we wish to create a function that takes the parameters we gave to determine what the largest number is. 
 
-Def max_num (num_1, num_2, num_3): 
-	If num_1 >= num_1 and num_1 >= num_3:
-		return (num_1)
-	elif num_2 >= num_1 and num_2 >= num_3:
-return (num_2)
-	else:
-		return(num_3)
-print(max_num(3, 4, 5))
+`Def max_num (num_1, num_2, num_3): `
+
+	INDENT1 `If num_1 >= num_1 and num_1 >= num_3:`
+
+		INDENT AGAIN `return (num_1)`
+
+	INDENT1 `elif num_2 >= num_1 and num_2 >= num_3:`
+
+`return (num_2)`
+
+	INDENT1 `else`:
+
+		INDENT 2 `return(num_3)`
+
+`print(max_num(3, 4, 5))`
 
 This would give us 5 as a response. These comparisons are useful for if statemetns in numbers. But can also work for strings or Boolians. 
 
