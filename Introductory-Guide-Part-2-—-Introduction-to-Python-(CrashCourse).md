@@ -273,7 +273,7 @@ Say that we now want all prime numbers within this range:
 
        ``else:``
 
-           ``print(val)``
+           `print(val)`
 
 _****Another fun example (with MadLibs)****_
 
@@ -371,56 +371,87 @@ _**Part 10: Lists in Python using functions!**_
 
 When working with values, lists can be incredibly useful. Hence, a serie sof functions exists for them. So, say we have a list. 
 
-friends = [“Venkmann”, “Stantz”, “Zedemore”, “Spengler”]
-lucky_numbers = [2, 4, 6, 8]
+``friends = [“Venkmann”, “Stantz”, “Zedemore”, “Spengler”]``
 
-One cool function is called the extend function. It’s used to append two lists together. 
+``lucky_numbers = [2, 4, 6, 8]``
 
-i.e. friends.append(lucky_numbers)
-print(friends)
+One cool function is called the _append function_. It’s used to append two lists together.
 
-Similarly, we can add details onto a list. 
+i.e. 
 
-i..e. friends.append(“Louis Tully”)
-print(friends)
+``friends.append(lucky_numbers)``
 
-To add something into the middle of the list, use the function insert:
-Friends.insert(1, “John”)
-Print(friends)
+``print(friends)``
 
-To remove: use friends.remove(“Venkman”)
-Print(friends)
+Similarly, we can add details onto a list using the _append function_. 
 
-We can also remove all the elements from a list. Use: friends.clear(), then print (friends). 
+i.e., 
 
-Another function: friends.pop()
-Removes the last element from the list.
+``friends.append(“Louis Tully”)``
 
-To see if something is in a list: friends.index(“Venkman”). Tells you it’s there. 
+``print(friends)``
 
-Can also count the number of occurances a number is in a list:
-Print(Friends.count(“INSERT NAME”))
+To add something into the middle of the list, use the _insert function_:
 
-Can also sort the list in alphabetical (strings) or ascending number(num) order:
-Print(friends.sort())
+``Friends.insert(1, “John”)``
 
-Can also copy a function by defining another function:
+``Print(friends)``
 
-i.e. friends_2 = friends.copy()
+To remove, use the _remove function_:
 
-Tuples: Data structure. Container to store multiple pieces of info. Similar to lsts, but with a few differnces. 
+``friends.remove(“Venkman”)``
 
-i.e. coordinates = (4, 5). Tupels cannot be changed or modified. 
+``Print(friends)``
 
-Print(coordinates[0]) = 4. 
+We can also remove all the elements from a list. Use the _clear function_:
 
-BUT CANNOT CHANGE THE ELEMENTS. 
+``friends.clear()`` 
 
-Differences between tuples and lists = one is immutable, one is not. Lists are used more often, but tuples can exist. 
+``print (friends)``
 
-i.e. coordinates = [(4, 5), (6,7), (8,9)] = this is a group of tuples. 
+Another function removes the last element from the list use the _pop function_: 
 
-FUNCTIONS
+``friends.pop()``
+
+To see if something is in a list to see if it's there, use the _index function_: 
+
+``friends.index(“Venkman”)``
+
+Can also count the number of occurances a number is in a list using the _count function_:
+
+``Print(Friends.count(“INSERT NAME”))``
+
+Can also sort the list in alphabetical (strings) or ascending number(num) order using the _sort function_:
+
+``Print(friends.sort())``
+
+Can also copy a function by _defining another function_:
+
+``friends_2 = friends.copy()``
+
+_****Part 11: TUPLES AND MORE TUPLES!****_
+
+Tuples are nothing other than a data structure; a container to store multiple pieces of info. Similar to lsts, but with a few differences. 
+
+i.e. 
+
+``coordinates = (4, 5)``
+
+**Tuples** **cannot be changed or modified**. 
+
+``Print(coordinates[0]) = 4``
+
+**BUT CANNOT CHANGE THE ELEMENTS**. 
+
+**Differences between tuples and lists** = one is **immutable**, one is **not**. Lists are used more often, but tuples can exist. 
+
+i.e. 
+
+``coordinates = [(4, 5), (6,7), (8,9)]`` 
+
+The above is a group of tuples. 
+
+_**Part 12: Intermediate Functions **_
 
 Collection of code to perform a task = definition. 
 Helps to organize code more easily. 
@@ -429,38 +460,49 @@ Say that we wish to have a function that says hello to the user.
 
 i.e. def (the key statement). 
 
-def say_hi(): 
-	MUST TO INDENTED!
-	i.e. print(“Hello world”)
+``def say_hi():`` 
+	 
+           ``print(“Hello world”)``
 
-For the function to work, we need to call it. When one writes “sayhi”, the program functions!
+**MUST BE INDENTED**
 
-Can add more information to the function; we do this by adding parameters. 
+For the function to work, we need to call it. When one writes “sayhi”, **the program functions**!
 
-Say that we want the function to know who to say hello to.
+We can also add more information to the function; we do this by adding **parameters**. 
+
+Say that we want the function to _**know who to say hello to**_.
 
 To do this:
 
-def say_hi(“name”): 
-	i.e. print(“Hello” + name)
+``def say_hi(“name”):``
+
+              ``print(“Hello” + name)``
 
 We can even use more parameters:
-def say_hi(“name”, “age”): 
-	i.e. print(“Hello” + name + “, you don’t look a day over” + str(age) + “years old”)
 
-*Note: Whenever one needs to add more details, be sure to create more functions. 
+``def say_hi(“name”, “age”):``
 
-NEXT = The return statement: recall that python functions are a collection of code used for a particular task.  To perform the task, we can call a function. Usually, we just call it. But sometimes we want information ack from the function; hence, we want not only an execution of the task, but also a communication of what occurred. This is what return does; it returns information from a function. 
+	``print(“Hello” + name + “, you don’t look a day over” + str(age) + “years old”)``
 
-Say we want to cube a number. 
+**Note: Whenever one needs to add more details, be sure to create more functions.**
+
+
+_**Part 13: The RETURN Statement**_
+
+Recall that python functions are a collection of code used for a particular task.  To perform the task, we can call a function. Usually, we just call it. But sometimes we want information ack from the function; hence, we want not only an execution of the task, but also a communication of what occurred. This is what return does; it returns information from a function. 
+
+Say we want to **cube** a number. 
 
 To create a function to cube a number, we would write:
 
-Def cube(num): 
-	num*num*num
+``Def cube(num): ``
+	``num*num*num``
 
-cube(3)
-If we run it, nothing HAPPENS! In fact, the cube function doesn’t do anything tey. It doesn’t work even if you write out the function. 
+``cube(3)``
+
+**But, if we run it, nothing HAPPENS! **
+
+In fact, the cube function doesn’t do anything tey. It doesn’t work even if you write out the function. 
 
 To get around this, we need to add a statement:
 
