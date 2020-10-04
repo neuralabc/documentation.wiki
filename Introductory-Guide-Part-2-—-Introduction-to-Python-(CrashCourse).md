@@ -1271,47 +1271,52 @@ student2 = Student(“Julie”, “Science”, 3.9)
 
 print(student1.on_honour()) – gives a result as True or False. This is just a very basic breakdown of how to use class functions. Helps the user to think about how they can modify values within an object. 
 
-Inheritance:
+_**Final Part: Inheritance**_
 
-Inheritance is where we can define a bunch of attributes/functions inside a class and create another class that can inherit these same attributes. 
+Inheritance is where we can define a bunch of attributes/functions inside a class and create another class that can inherit these same attributes. I will make 
 
 i.e. 
 
-class Swedish_Chef:
+`class Swedish_Chef:`
 
-def make_chicken(self):
-	print(“The chef has made a chicken! HUHUHUHU”)
+`def make_chicken(self):`
 
-def make_salad(self):
-	print(“The chef has thrown some salad at you”)
+	`print(“The chef has made a chicken! HUHUHUHU”)`
 
-def make_special_dish(self):
-	print(“The chef has made a special dish…Buyer beware…”)
+`def make_salad(self):`
 
-On a new file: 
+	`print(“The chef has thrown some salad at you”)`
 
-From Chef import Swedish_Chef
+`def make_special_dish(self):`
 
-myChef = Swedish_Chef()
+	`print(“The chef has made a special dish…Buyer beware…”)`
 
-myChef.make_chicken() 
+**On a new file: **
+
+`From Chef import Swedish_Chef`
+
+`myChef = Swedish_Chef()`
+ 
+`myChef.make_chicken() `
 
 Say that now you want to model a different chef. If a new Chef could do the same as our regular chef and has different (better) dishes. 
 
-We could either redo the same steps via copy and paste OR can use inheritance. 
+We could **either redo the same steps** via copy and paste **OR can use inheritance**. 
 
-To do so, write:
+To do so, **write**:
 
-From Chef import Swedish_Chef
+`From Chef import Swedish_Chef`
 
-Class BetterChef(Chef): 
-	Def make_newfood(self)” 
-		Print(“The chef makes you a wonderful dish that both reminds you of the flavours of your youth and the gentle aroma of the meals tasted on a Grand Tour of Europe”
+`Class BetterChef(Chef): `
 
-This then allows the following to work just as it did before!
+	`Def make_newfood(self)” `
 
-myNewChef = BetterChef()
+		`Print(“The chef makes you a wonderful dish that both reminds you of the flavours of your youth and the gentle aroma of the meals tasted on a Grand Tour of Europe”`
 
-myNewChef.make_newfood()
+_This then allows the following to work just as it did before!_
+
+`myNewChef = BetterChef()`
+
+`myNewChef.make_newfood()`
 
 NOTE: Because the class is inheriting the values/statements of another class, if you want to override it, this must be done on the file of the new chef. Doing so allows the new data to override the previous statement. 
