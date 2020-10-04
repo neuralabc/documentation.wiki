@@ -195,103 +195,179 @@ To convert into a string,
 
 _**Part 7: Getting input from users: **_
 
-Input(ADD USER PROMPT; information used to access the info) i.e. “Enter your name: “)
-Can use this as a variable. i.e. name = input(name)
-name = input(“Enter your name: “))
-age = input(“Enter your age: “))
+Input(ADD USER PROMPT; information used to access the info) i.e. 
 
-i.e. print(“Hello” + name + “! You are ” + age”
+``“Enter your name: (“")``
 
-A cool example: Creating a little function. 
 
-Num1 = input(“Enter a number: “)
-Num2 = input(“Enter another number: “)
-Result = num1 + num2:
-Print(result) 
+Can use this as a variable. i.e. 
 
-But this doesn’t work. Why? Because Python interprets the above statement as a string. 
+``name = input(name)``
+
+Such that, 
+
+``name = input(“Enter your name: “))``
+
+``age = input(“Enter your age: “))``
+
+i.e. 
+
+``print(“Hello” + name + “! You are ” + age”)``
+
+**A cool example: Creating a little function. **
+
+``Num1 = input(“Enter a number: “)``
+
+``Num2 = input(“Enter another number: “)``
+
+``Result = num1 + num2:``
+
+   ``Print(result)``
+
+**But this doesn’t work**. Why? **Because Python interprets the above statement as a string**. 
 
 To get to a whole number, use: 
 
-Result = int(num1) + int(num2)
-*int function works for whole numbers. 
+``Result = int(num1) + int(num2)``
 
-To use numbers as whole numbers, use the function of float(num1) + float(num2). 
+Note here that the ``int`` function works for **whole numbers**. 
 
-Here’s a fun example: How do you make a sequence that selects odd numbers from 1 to 10?
+To use **numbers as whole numbers**, use the following function: 
+
+``float(num1) + float(num2)``
+
+_**Here’s a fun example: How do you make a sequence that selects odd numbers from 1 to 10?**_
 
 Answer:
 
-Begin = int(input("Enter number"))
-End = int(input("Enter end number"))
+``Begin = int(input("Enter number"))``
 
-for i in range(Begin, End):
-    if int(i%2) == 1: 
-        print(i)
+``End = int(input("Enter end number"))``
+
+``for i in range(Begin, End):``
+
+   `` if int(i%2) == 1: ``
+
+       `` print(i)``
+
 
 TADAH!!!
 
+_**One QUARTER WAY MARK! AND QUIZ TIME (not really...)**_
+
 Say that we now want all prime numbers within this range:
 
-Begin = int(input("Enter number"))
-End = int(input("Enter end number"))
+``Begin = int(input("Enter number"))``
+
+``End = int(input("Enter end number"))``
 
 ``for i in range(Begin, End):``
 
 ``for i > 1: 
-       for n in range(2, End): 
-           if (val % n) == 0: 
-               break``
-      `` else: 
+
+      `` for n in range(2, End): ``
+
+         ``if (val % n) == 0:``
+
+               ``break``
+
+       ``else:``
+
            ``print(val)``
 
-**Another fun example (with MadLibs)**
+_****Another fun example (with MadLibs)****_
 
-``Print(“Roses are red”)
-Print(“Violets are blue”)
-Print(“I love tapioca pudding”)
-Print(“I may or may not be in my late eighties”)``
+``Print(“Roses are red”)``
 
-Say that we want to switch things up a bit:
-Adjective = input(“Enter a colour”)
-Flower_name = input(“Enter a flower name”)
-Noun = input(“Enter a noun”)
-Age = input(“Enter a life decade range”)
+``Print(“Violets are blue”)``
 
-Print(“Roses are ” + Adjective)
-Print(Flower_name + “are blue”)
-Print(“I love” + Noun)
-Print(“I may or may not be in my late” + Age)
+``Print(“I love tapioca pudding”)``
 
-Lists: Structures to store large series of information. 
-A lot of times, working with large amounts of data. Need to manage and organize well. 
-Generally, create a list and then use it thoruhgtout the program. 
+``Print(“I may or may not be in my late eighties”)``
 
-Creat ae a list much like a variable. 
+Ok, so so far, we just have a lot of scripts.
 
-i.e. friends = [“Tom”, “Bill”, “Will”] 
+Say that we want to switch things up a bit, by defining a few variables:
 
-Can then access individual items in this. Can use strings, numbers or Boolians. To see, can do: 
-Print(friends). Can also access via index. Remember: THE INDEX STARTS AT 0. 
+``Adjective = input(“Enter a colour”)``
 
-To access one element in an index, write:
-Print(friends[Bill]) or Print(friends[1])
+``Flower_name = input(“Enter a flower name”)``
+
+``Noun = input(“Enter a noun”)``
+
+``Age = input(“Enter a life decade range”)``
+
+THEN, we can say:
+
+``Print(“Roses are ” + Adjective)``
+
+``Print(Flower_name + “are blue”)``
+
+``Print(“I love” + Noun)``
+
+``Print(“I may or may not be in my late” + Age)``
+
+_**PART 8: THE AWESOME POWER OF LISTS! (We use a lot of these)**_
+
+Lists are structures that store **large amounts** of information. 
+
+A lot of times, one will be working with large amounts of data. So, one needs to manage it and organize well. 
+
+Generally, we create a list and then use it throughout the program. 
+
+Creat ae a list is much creating a variable. 
+
+i.e. 
+
+``friends = [“Tom”, “Bill”, “Will”]``
+
+Can then access individual items in this. 
+
+Can use strings, numbers or Boolians. 
+
+To see, can do: 
+
+``Print(friends)`` 
+
+Can also access via index, but remember: _**THE INDEX STARTS AT 0.**_ 
+
+To access one element in an **index**, write:
+
+``Print(friends[Bill])`` 
+
+or 
+
+``Print(friends[1])``
 
 Note: If you use negatives, it indexes at the end of the list. i.e. print(friends[-1]) = from the back of the list. Position -1 is the first position from the end of the list. 
- COOL FUNCTION. To specify everything beyond a certain point, use the term:
 
-Print(friends[1:]). That accesses everything PAST position 1 (including 1) in the list. i.e. Bill and Will. 
+_**SIDE NOTE**_
+
+_**To specify everything beyond a certain point, use the term:**_
+
+``Print(friends[1:])``
+
+_**THIS IS VERY USEFUL **_
+
+It accesses everything **PAST** position 1 (**including 1**) in the list. 
+
+In our Tom, Bill and Will example, this would mean that we would see Bill and Will (positions 1 and 2, respectively) 
+
+_**Part 9: RANGES in LISTS**_
 
 To select a range, place another value after the colon. 
 
-Say that you wish to change a value however. i.e. Bill to Phil. 
+Say that you wish to change a value however. i.e. Bill to Julia (you want to diversity your friends and Bill's just been a jerk lately). 
 
-friends = [“Tom”, “Bill”, “Will”] 
-friends[1] = Julia
-print(friends[1])
-This would now function with Julia instead of Bill. 
+``friends = [“Tom”, “Bill”, “Will”]``
 
-Pt 2: lists in Python using functions!
+``friends[1] = Julia``
+
+``print(friends[1])``
+
+This would now provide the name **Julia** instead of **Bill**. 
+
+_**Part 10: Lists in Python using functions!**_
 
 When working with values, lists can be incredibly useful. Hence, a serie sof functions exists for them. So, say we have a list. 
 
