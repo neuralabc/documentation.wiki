@@ -16,7 +16,7 @@ _**Part 2: How to write a basic program**_
 
  To draw a shape:  ``print(“           |”)``
                    
-``print(“          /|”)``
+                   ``print(“          /|”)``
 
 NOTE: The computer executes each code **in order**. **Hence, must be careful**!
 
