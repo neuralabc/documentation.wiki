@@ -14,7 +14,8 @@ The main idea of Python is that it is a **language**. Hence, one must know the b
 
 _**Part 2: How to write a basic program**_
 
- To draw a shape:  ``print(“           |”)``
+ To draw a shape:  
+``print(“           |”)``
 
 `print(“          /|”)`
 
