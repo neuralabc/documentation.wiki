@@ -722,7 +722,7 @@ Then run!
 
 _There you have it, a mini-calculator_. 
 
-Part 17: Using Dictionaries in Python
+_**Part 17: Using Dictionaries in Python**_
 
 Dictionaries in Python: these are special storage places where one can store key-value pairs. One can then refer to information by its key. 
 
@@ -765,7 +765,8 @@ Or:
 
 * Keys can also be NUMBERS! Just use numbers instead of strings for the key.
 
-_**Part 17: WHILE-Loops **_ 
+_**Part 18: WHILE-Loops **_
+ 
 **THIS IS ONE OF THE MOST IMPORTANT PARTS THAT IS REQUIRED FOR NEUROIMAGING ANALYSES (it's just incredibly useful)**
 
 A 'While' loop is a code that repeats itself. It is useful as it allows one to repeat a code **multiple times**. 
@@ -826,40 +827,48 @@ Notice however the logic of the game, you have your information (the variables) 
 
 **But we use if /else statements to limit both the number of trials and the outcome message that the participant obtains. **
 
-_**Part 18: FOR LOOPS**_ **THESE ARE AS IMPORTANT AS WHILE LOOPS**!
+_**Part 19: FOR LOOPS**_ 
 
-FOR loops are special types of loops. 
+**THESE ARE AS IMPORTANT AS WHILE LOOPS**!
 
-They allow us to loop over different collection in Python for **discrete variables** (i.e. letters or series of numbers). 
+FOR loops are special types of loops. They allow us to loop over different collection in Python for **discrete variables** (i.e. letters or series of numbers). 
 
-i.e. 
-for variable in “longer word”:
-	print(variable)
 
-*This gives a different letter on each trial.
+`for variable in “longer word”:`
 
-Another version of a for loop using an array:
+	`print(variable)`
 
-friends = [“Monica”, “Phoebe”, “Rachel”]
-For friend in friends:
-	print(friend)
+**This gives a different letter on each trial.**
+
+For loops can also use arrays:
+
+`friends = [“Monica”, “Phoebe”, “Rachel”]`
+
+`for friend in friends:`
+
+	`print(friend)`
 
 This loops through each value in the array. 
 
 Can also loop through a series of numbers. 
 
-i.e. for index in range(10):
-	print(index)
+`for index in range(10):`
+
+	`print(index)`
 
 OR 
 
-for index in range(3, 10):
-	print(index)
-Ranges are also helpful for arrays:
+`for index in range(3, 10):`
 
-friends = [“Monica”, “Phoebe”, “Rachel”]
-For index in range(len(friends)):
-	print(friends[index])
+	`print(index)`
+
+**Ranges are also helpful for arrays:**
+
+`friends = [“Monica”, “Phoebe”, “Rachel”]`
+
+`For index in range(len(friends)):`
+
+	`print(friends[index])`
 
 This provides a range for all the values in the array. 
 
@@ -867,19 +876,25 @@ For loops can also loop through strings.
 
 Say we have a range up to 5:
 
-for index in range(5):
-	if index == 0:
-		print(“first iteration”)
-	else:
-		print(“Not the first iteration”)
+`for index in range(5):`
 
-The exponent function
+	`if index == 0:`
 
-Takes a number and raises it to a power. 
+		`print(“first iteration”)`
+
+	`else:`
+
+		`print(“Not the first iteration”)`
+
+_**Part 20: The exponent function**_
+
+This function, as its name suggests, takes a number and raises it to a power. 
 
 Normally in Python, we could simply write:
 
-Print(x**y). This is xy. 
+`Print(x**y)`
+
+This is xy. 
 
 But there’s aother way that one could calculate exponents. AND it uses a for loop. 
 
