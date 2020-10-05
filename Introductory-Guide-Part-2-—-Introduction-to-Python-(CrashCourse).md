@@ -670,14 +670,14 @@ But can also work for strings or Boolians.
 
 Notice the term **>=** is a comparison operator, used to define our comparison. 
 
-Other operators: 
+Other useful operators: 
 
-* == means equivalent
-* != means not equal
-* > Means greater than
-* < less than
-* >= greater than or equal to
-* <= less than or equal to
+1.  == means equivalent
+2.  != means not equal
+3.  > Means greater than
+4.  < less than
+5.  >= greater than or equal to
+6.  <= less than or equal to
 
 _**These are VERY useful!**_
 
@@ -850,7 +850,7 @@ For loops can also use arrays:
 
 This loops through each value in the array. 
 
-Can also loop through a series of numbers. 
+**Can also loop through a series of numbers. **
 
 `for index in range(10):`
 
@@ -870,9 +870,9 @@ OR
 
 	`print(friends[index])`
 
-This provides a range for all the values in the array. 
+**This provides a range for all the values in the array. **
 
-For loops can also loop through strings. 
+_**For loops can also loop through strings. **_
 
 Say we have a range up to 5:
 
@@ -888,388 +888,533 @@ Say we have a range up to 5:
 
 _**Part 20: The exponent function**_
 
-This function, as its name suggests, takes a number and raises it to a power. 
+**This function, as its name suggests, takes a number and raises it to a power. **
 
 Normally in Python, we could simply write:
 
 `Print(x**y)`
 
-This is xy. 
+This is **xy**. 
 
-But there’s aother way that one could calculate exponents. AND it uses a for loop. 
+But there’s aother way that one could calculate exponents. **And, it uses a **for loop****. 
 
-Def raise_to_power (base_num, exp_num): 
-	result (this is a variable) = 1
-	for index in range(exp_num):
-		result = result * base_num
-return result
-print( raise_to_power (base_num, exp_num))
+`Def raise_to_power (base_num, exp_num): `
 
-And there you have it! 
+	`result (this is a variable) = 1`
+
+	`for index in range(exp_num):`
+
+		`result = result * base_num`
+
+`return result`
+
+`print(raise_to_power (base_num, exp_num))`
+
+**And there you have it! **
 
 *NOTE: You’re repeating the same equation exp_number of times; the information however is looped in the result variable.
 
-Next: Nested Loops 
+_**Part 21: Nested Loops and 2D lists:** _
 
-Here we go! Two new concepts: 
+**Say that we want to have a list: **
 
-2D lists:
-
-Say that we want to have a list: 
-
-Num_grid = [ 
-	1, 2, 3, 4
-]
+`Num_grid = [ `
+	`1, 2, 3, 4`
+`]`
 
 But another thing that can be done is to make all the elements inside the list a list!
 
-i.e. num_grid = [
-     [1, 2, 3], 
-     [4, 5, 6], 
-     [7, 8, 9], 
-     [0]
-]
+    ` num_grid = [`
+     `[1, 2, 3], `
+     `[4, 5, 6], `
+     `[7, 8, 9], `
+     `[0]`
+`]`
 
-This has four rows and three columsn. Say that you want to access one of the arrays.
+*** This has four rows and three columns**. 
 
-Print(num_grid[0][0]) = 1 (in this case)
+**Say that you want to access one of the arrays.**
 
-This gives the information for a [row][column]
+`Print(num_grid[0][0]) = 1 `(in this case)
 
-But we can even take this idea a bit further, by creating a nested for loop (a for loop inside of a for loop). This can be used to print out all the elements inside of this array. 
+This gives the information for **[row][column]**
 
-For row in num_grid:
-	Print (row)
+_**But!!!!**_ we can even take this idea a bit further, by creating a **nested-for loop** (a for loop inside of a for loop). 
 
-Gives each row. BUT! To give each piece, we need another piece of information. 
+This can be used to print **out all the elements inside of this array**. 
 
+`For row in num_grid:`
 
-For row in num_grid:
-	For col in row:
-		Print (col)
+	`Print (row)`
 
-This prints out each element in an array. This is how you use a 2D list. 
+Gives each row. BUT! To give each piece, **we need another piece of information**. 
 
-TRANSLATOR example. 
+`For row in num_grid:`
+
+	`For col in row:`
+
+		`Print (col)`
+
+**This prints out each element in an array**. This is how you obtain a 2D list. 
+
+_**Part 22: Using what we know using a translation **_
 
 Say that we want to devise a translator that converts all vowels into the letter g. 
-i.e. hi => hg
-How do we do this? Well, let’s first create a translator function. 
+
+`hi => hg`
+
+How do we do this? 
+
+**Well, let’s first create a translator function**. 
+
+`Def translate (phrase):`
+
+`translation = “”:`
+
+`for letter in phrase:`
+
+		`if letter in “AEIOUaeiou”:`
+
+			`translation = translation + “g”`
+
+		`else:`
+
+			`translation = translation + letter`
+
+	`return translation`
+
+`print(translate(input(“Enter a phrase: ”)))`
+
+**And that’s how the for loop can be combined with an if statement. **
+
+_**To keep the code simpler, we can also write:**_
 
 Def translate (phrase):
+
 translation = “”:
-for letter in phrase:
-		if letter in “AEIOUaeiou”:
-			translation = translation + “g”
-		else:
-			translation = translation + letter
-	return translation
 
-print(translate(input(“Enter a phrase: ”)))
+`for letter in phrase:`
 
-And that’s how the for loop can be combined with an if statement. To keep the code simpler, we can also write:
+		`if letter.lower in “aeiou”:`
 
-Def translate (phrase):
-translation = “”:
-for letter in phrase:
-		if letter.lower in “aeiou”:
-			if letter.isupper: 
-translation = translation + “G”
-			else:
-translation = translation + “g”
-		else:
-			translation = translation + letter
-	return translation
+			`if letter.isupper: `
 
-print(translate(input(“Enter a phrase: ”)))
+                            `translation = translation + “G”`
 
-Next: How to make comments:
+			`else:`
+
+                              `translation = translation + “g”`
+
+		`else:`
+
+			`translation = translation + letter`
+
+	`return translation`
+
+`print(translate(input(“Enter a phrase: ”)))`
+
+_****Part 23: How to make comments (VERY IMPORTANT TO REMEMBER WHAT YOU DID, or WHAT YOU WERE TRYING TO DO)****_
 
 Print(“Comments are fun”)
 
 Say that you just want to have a file for yourself. To do so, place a #.
 
-i.e. # This is just a side note or THIS IS WHAT THE CODE DOES
-To make a comment on multiple lines, just create another comment with a little hashtag. 
+i.e. 
 
-Comments can also be done with ‘’’. But officially, use #. Comments can also be helpful for understanding line code. Used to make sure that some codes are removed from the code. 
+`# This is just a side note or THIS IS WHAT THE CODE DOES`
 
-How to catch errors in Python
+To make a comment on multiple lines, just create another comment with a **little hashtag**. 
 
-i.e. number = int(input(“Enter a number: “))
-print(number)s
+Comments can also be done with ‘’’. 
 
-Say someone only mentions a written case. To handle this, use a try accept block. 
+**But officially, use #. **
+
+Comments can also be helpful for understanding line code. Used to make sure that some codes are removed from the code. 
+
+_**Part 24: How to catch errors in Python (DEBUG)**_
+
+i.e., 
+
+`number = int(input(“Enter a number: “))`
+
+`print(number)`
+
+Say someone only mentions a written case. **To handle this, use a "try/except" method**. 
 
 Say if someone entered a string, we can use: 
 
-Try:  
+`**Try**: ` 
 
-number = int(input(“Enter a number: “))
-print(number)s
+`number = int(input(“Enter a number: “))`
 
-except:
-	print(“Invalid input”)
+`print(number)`
 
-Therefore, this handles the error! We can accept certain errors. i.e. Can specify the type of error. 
+`except:`
 
-i.e. 
+	`print(“Invalid input”)`
 
-number = int(input(“Enter a number: “))
-print(number)s
+Therefore, this handles the error! 
 
-except ZeroDivisionError:
-print(“Divided by zero”)
-except ValueError:
-	print(“Invalid input”)
+We can accept certain errors. And most importantly, we can _**specify**_ the type of error. 
 
-This can specify what the problem is. Interestingly, you can store the error as a variable. 
+For example: 
 
-i.e. except ZeroDivisionError as err:
-prin(err). It will state division by zero. 
+`number = int(input(“Enter a number: “))`
 
-Note that the more specific one is about the type of error, the better it is; it facilitates understanding of what occurred. 
+`print(number)s`
 
-Now: Reading from external files in Python. 
+`except ZeroDivisionError:`
 
-Individua;soften want to read files outside of their Python files (i.e. text files, html)
+`print(“Divided by zero”)`
 
-To do so, use the Python read command. 
+`except ValueError:`
 
-i.e. Say that you want to read a file in Python. 
+	`print(“Invalid input”)`
 
-Open(“NAME OF FILE”, mode of file). 
-Name of file.close()
+This can specify what the problem is. **Interestingly, you can store the error as a variable.** 
+
+`except ZeroDivisionError as err:`
+
+`prin(err)`
+
+**This will state division by zero. **
+
+Note that **the more specific one is about the type of error**, **the better** it is; it facilitates understanding of what occurred. 
+
+
+_**Part 25: Reading from external files in Python**_ 
+
+**WE DO NOT REALLY USE THIS ONE**
+
+Individuals often want to read files outside of their Python files (i.e. text files, html)
+
+To do so, **use** **the Python** **read** **command**. 
+
+For example, say that you want to read a file in Python. 
+
+`Open(“NAME OF FILE”, mode of file). `
+
+`Name of file.close()`
+
 *Name of the file is written if the file in the same directory of the Python file one is using otherwise type the relative path, or the absolute path.
 
-Whenever you open a file, you need to close it as well. Hence, generally, it’s a good idea that whenever you open up a file, you want to make sure that you close it at some point. 
+Whenever you open a file, you need to close it as well. 
 
-Mode include: “r” = read
-“w” = write
-“a” = append
-“r+” = read and write
+Hence, generally, it’s a good idea that whenever you open up a file, you want to make sure that you close it at some point. 
+
+Mode include: 
+
+a. “r” = read
+b. “w” = write
+c. “a” = append
+d. “r+” = read and write
 
 This open function will open the file. But generally, it’s easier to use this open function if you save it as a variable.
 
 To find out what’s in the file, we can first:
 
-    * 1)	Check that the file is readable:
+1) **Check that the file is readable**:
 
-employee_file = open(“employees.txt”, “r”). 
-Print(employee_file.readable())
+`employee_file = open(“employees.txt”, “r”)`
 
-This will give a True or False statement as to the file’s readability. Note that this statement would be False if we were given permission to write in it. 
+`Print(employee_file.readable())`
 
-    * 2)	To read all the information on the file, type: 
+This will give a True or False statement as to the file’s readability. 
 
-employee_file = open(“employees.txt”, “r”). 
-Print(employee_file.read())
+**Note that this statement would be False if we were given permission to write in it. **
 
-    * 3)	To read one line, write: 
+2) **To read all the information on the file, type**: 
 
-employee_file = open(“employees.txt”, “r”). 
-Print(employee_file.readline())
-employee_file.close()
+`employee_file = open(“employees.txt”, “r”) `
 
-*To read several lines write: file.readlines()
-This function takes all the lines and places it in a list. One can then access each line via their number in the list. 
+`Print(employee_file.read())`
 
-i.e. employee_file = open(“employees.txt”, “r”). 
-Print(employee_file.readlines()[0]) 
-employee_file.close()
+3) **To read one line, type**: 
 
-In this case, this shows the first item in the list. 
+`employee_file = open(“employees.txt”, “r”)`
+ 
+`Print(employee_file.readline())`
 
-One can also use the readlines function with a for loop. 
+`employee_file.close()`
 
-i.e. 
-employee_file = open(“employees.txt”, “r”).
-for employee in employee_file.readlines():
-	Print(employee)
-employee_file.close()
+4) **To read several lines type:** 
 
-This is another way to read all employees in the file. 
+`file.readlines()`
 
-Writing and appending to files in Python
+**This function takes all the lines and places it in a list. **
 
-employee_file = open(“employees.txt”, “r”). 
-Print(employee_file.read())
-employee_file.close()
+5) One can then access each line by their number in the list. 
 
-Say that now we want to add some text onto the file. 
+`employee_file = open(“employees.txt”, “r”). `
 
-To do this: 
+`Print(employee_file.readlines()[0]) `
 
-employee_file = open(“employees.txt”, “a”). 
-Print(employee_file.write(“Tom - HR”))
-employee_file.close()
+`employee_file.close()`
 
-This adds this information to the original file. Must be careful; if you append twice, it adds the details to the same line twice. To add a new line, remember to place:  (“\nTom – HR”)
+_In this case, this shows the first item in the list. _
 
-BUT! If you change the mode: 
+6) One can also use the read-lines function using _**for loop**_. 
 
-employee_file = open(“employees.txt”, “w”). 
-Print(employee_file.write(“Tom - HR”))
-employee_file.close()
+`employee_file = open(“employees.txt”, “r”)`
 
-The only bit of information that will be there is Tom – HR. NOTHING ELSE. 
+`for employee in employee_file.readlines():`
 
-W can also create a new file. How? Change the extension or name of the file!
+	`Print(employee)`
 
-i.e. employee_file = open(“employees1.txt”, “w”). 
-Print(employee_file.write(“Tom - HR”))
-employee_file.close()
+`employee_file.close()`
+
+_**Part 26: Writing and appending to files in Python**_
+
+**WE DO NOT REALLY USE THIS ONE**
+
+Let's open a file to see what it says.
+
+`employee_file = open(“employees.txt”, “r”)`
+
+`Print(employee_file.read())`
+
+`employee_file.close()`
+
+Say that now we want to **add some text** onto the file. 
+
+**To do this (using in this example the prexisting files of Tom and HR in mode a): **
+
+`employee_file = open(“employees.txt”, “a”). `
+
+`Print(employee_file.write(“Tom - HR”))`
+
+`employee_file.close()`
+
+This adds this information to the original file. 
+
+Must be careful; **if you append twice, it adds the details to the same line twice**. 
+
+To add a new line, remember to place:  (“\nTom – HR”)
+
+**BUT! If you change the mode**: 
+
+`employee_file = open(“employees.txt”, “w”)`
+
+`Print(employee_file.write(“Tom - HR”))`
+
+`employee_file.close()`
+
+**The only bit of information that will be there is Tom – HR. NOTHING ELSE. **
+
+**Write (w) can also create a new file. How? Change the extension or name of the file!**
+
+`employee_file = open(“employees1.txt”, “w”)`
+
+`Print(employee_file.write(“Tom - HR”))`
+
+`employee_file.close()`
 
 To make the file html: 
-i.e. employee_file = open(“employees1.html”, “w”). 
-Print(employee_file.write(“<p> This is HTML </p>”))
-employee_file.close()
 
-Modules:
+`employee_file = open(“employees1.html”, “w”). `
+
+`Print(employee_file.write(“<p> This is HTML </p>”))`
+
+`employee_file.close()`
+
+_**Part 27: Modules in Python**_
 
 Modules are a Python file we can import into another file in Python. 
 
 How do we do this you ask? Go to the top of a new Jupyter notebook file and write: 
 
-Import NAME OF FILE
+`Import NAME OF FILE`
 
 Can then use all the files in that. 
 
-i.e. 
+`print(useful_tools.roll_dice(#))`
 
-print(useful_tools.roll_dice(#))
+Hence, **importing files from other files saves time from copying and pasting over and over again**. 
 
-Hence, importing files from other files saves time from copying and pasting over and over again. 
+**Place to find a mega list of modules** = **Python Module Index**. 
 
-Place to find a mega list of modules = Python Module Index. These are modules inside of Python that one can already access. 
+These are modules inside of Python that one can already access. 
 
-Using modules can seriously save time. There’s a lot of files. The question is: where are all these modules stored? Some are stored within (built-in). While others are NOT built in but they are in external libraries.  
+**Using modules can seriously save time**. There’s a lot of files. 
 
-In addition looking at these standard modules, there are many other modules that are installed beyond Python. To do so, find a source online! Part of the fun with computer languages is looking for new formats. 
+The question is: where are all these modules stored? 
 
-i.e. pip. Pip is used as a package manager to install different Python modules. 
+Some are stored within (built-in). While others are NOT built in but they are in **external libraries**.  
+
+In addition to looking at these standard modules, there are many other modules that are installed beyond Python. 
+**To do so, find a source online!** 
+
+Part of the fun with computer languages is looking for new formats. 
+
+i.e. `pip`
+
+_**Pip is used as a package manager to install different Python modules. **_
 
 First: make sure that Pip is installed; go onto your terminal (konsole) and write: 
-Pip – version
 
-If not, install Pip! Most legitimate Python modules use Pip. 
+**Pip – version**
+
+If not, install Pip! **Most legitimate Python modules use Pip.** 
 
 Say that we find Python Docs, which we like. To download, write:
 
-Pip install python-docx. 
-THEN PRESS ENTER. Tadah! The new download should now be in site-packages in the external library. In this case, the file is under “docs”. 
-To import, write: 
+`Pip install python-docx`
 
-Import docx
+`THEN PRESS ENTER. `
 
-And now, you can use it! To remove, can also use Pip. 
+Tadah! 
 
-Go back to the terminal and type:
+The new download should now be in site-packages in the external library. In this case, the file is under “docs”. 
 
-Pip unistall python.docx
+_**To import, write: **_
+
+`Import docx`
+
+And now, you can use it! 
+
+_**To remove, can also use Pip**_. Go back to the terminal and type:
+
+`Pip unistall python.docx`
 
 While there are tons of these modules, the quest is now to find which ones are most useful. 
 
-Classes and Objects in Python
+**_Part 28: Classes and Objects in Python_**
 
-Not all data can be stored as Strings, numbers of boolians. But we can create our own datatypes. 
+Not all data can be stored as strings, numbers or Boolians. **WE can create our own datatypes**. 
 
-How? Make a new class. Say that you want to represent a student in Python. Can create a class for a student. 
+How? _**Make a new class**_. 
+
+Say that you want to represent a student in Python. _**Can create a class for a student**_. 
 
 Do so via typing, and then using an initialized function:
 
-class Student:
-	 def __init__(self, name, major, GPA, is_on_vacation): 
-		self.name = name
-		self. major = major
-self. GPA = GPA
-		self. is_on_vacation = is_on_vacation
+`class Student:`
 
-This is just a template, however.  
-To then create an example, we create an object on a new page, and write:
+	 `def __init__(self, name, major, GPA, is_on_vacation): `
 
-From Student (file name) import Student (the class)
+		`self.name = name`
 
-Student1 = student(“Tony”, “Arts”, 3.8, False)
-print(student1.name OR GPA OR major OR is_on_vacation)
- What’s cool about this, is that you can create a class to model a real datatype. 
+		`self. major = major`
 
+`self. GPA = GPA`
 
+		`self. is_on_vacation = is_on_vacation`
 
+This is just a _**template**_, however. 
+ 
+To then create an example, **we create an object on a new page, and write**:
 
+`From Student (file name) import Student (the class)`
 
-Fun example: Building a MCQ Quiz
+`Student1 = student(“Tony”, “Arts”, 3.8, False)`
+
+`print(student1.name OR GPA OR major OR is_on_vacation)`
+
+_**What's quite cool about this, is that you can create a class to model a real datatype. **_
+
+_**Part 29: Fun example: Building a Multiple Choice Style Quiz**_
 
 This involves classes, if statements and loops all together. 
 
 Here we have our basics:
 
-Question_prompts = [
-	“What colour is the sky?\n(a)Green\n(b) Violet\n(c)Red\n(d)Blue\n\n”,
-	“What colour is a banana?\n(a)Grey\n(b) Yellow\n(c)Red\n(d)Blue\n\n”,
-	“What colour is a red car?\n(a)Green\n(b) Yellow\n(c)Red\n(d)Blue\n\n”
-]
+Question_prompts = 
 
-There are two parts however: The question and the answer. To store the question and the answer, we need to create a class. On another page write: 
+`[`
+	`“What colour is the sky?\n(a)Green\n(b) Violet\n(c)Red\n(d)Blue\n\n”,`
+	`“What colour is a banana?\n(a)Grey\n(b) Yellow\n(c)Red\n(d)Blue\n\n”,`
+	`“What colour is a red car?\n(a)Green\n(b) Yellow\n(c)Red\n(d)Blue\n\n”`
+`]`
 
-class Question:
-	def__init__(self, prompt, answer):
-		self.prompt = prompt
-		self.answer = answer
+There are two parts however: **The question and the answer**. 
+
+To store the question and the answer, **we need to create a class**. _On another page, write_: 
+
+`class Question:`
+
+	`def__init__(self, prompt, answer):`
+
+		`self.prompt = prompt`
+
+		`self.answer = answer`
 
 Then, on the main Python file, write:
 
-From Question import Question
+`From Question import Question`
 
 Then, one can write: 
 
-Question = [
-	Question(question_prompts[0], “d”),
-	Question(question_prompts[1], “b”),
-	Question(question_prompts[2], “c”),
-]
+`Question = 
 
-Def  run_test(questions) :
-	Score = 0
-	for question in questions:
-answer = input(question.prompt). 
-if answer == question.answer:
-		score +=1
-print(“You got “ + str(score) + “/” + str(len(questions) + “correct”)
+[`
+	`Question(question_prompts[0], “d”),`
 
-run_test(questions)
+	`Question(question_prompts[1], “b”),`
 
-Then click enter
-So, this helps to create a full MCQ test.
+	`Question(question_prompts[2], “c”),`
+`]`
 
-Class Functions in Python
+`Def  run_test(questions) :`
+
+	`Score = 0`
+
+	`for question in questions:`
+
+`answer = input(question.prompt)`
+
+`if answer == question.answer:`
+
+		`score +=1`
+
+`print(“You got “ + str(score) + “/” + str(len(questions) + “correct”)`
+
+`run_test(questions)`
+
+_**Then click enter**_
+
+_**Part 30: Class Functions in Python**_
 
 These are used to adjust our classes using specific designated functions. 
 
-Saved on a student file:
+Saved on a student file (with info already there):
 
 Class Student:
-def __init__(self, name, major, GPA): 
-		self.name = name
-		self. major = major
-self. GPA = GPA
 
-A class function would be: 
+`def __init__(self, name, major, GPA): `
 
-def on_honor(self): 
-	if self.GPA >=3.5:
-		return True
-	else: 
-		return False
+		`self.name = name`
 
-On another file, write: 
+		`self. major = major`
 
-From student import Student
+`self. GPA = GPA`
 
-student1 = Student(“Brian”, “Arts”, 3.4)
-student2 = Student(“Julie”, “Science”, 3.9)
+A **class function would be:** 
 
-print(student1.on_honour()) – gives a result as True or False. This is just a very basic breakdown of how to use class functions. Helps the user to think about how they can modify values within an object. 
+`def on_honor(self): `
+
+	`if self.GPA >=3.5:`
+
+		`return True`
+
+	`else: `
+
+		`return False`
+
+On **another file,** write: 
+
+`From student import Student`
+
+`student1 = Student(“Brian”, “Arts”, 3.4)`
+
+`student2 = Student(“Julie”, “Science”, 3.9)`
+
+`print(student1.on_honour()) `
+
+This gives a result as True or False. 
+
+This is just a _very basic breakdown_ of how to use class functions. 
+
+Helps the user to think about **how they can modify values within an object**. 
 
 _**Final Part: Inheritance**_
 
