@@ -21,7 +21,7 @@ Local address:port is listed first, then remote address:port (i.e., to <-- from)
 
 ```ssh -N -L localhost:8888:localhost:8889 user@hostname``` 
 
-### HERE's THE TRICK. On your prior tab/window/terminal (especially for Macs) replace the ```local host 8889``` with the local host that your computer TELLS YOU. Then enter your username@neuralabccs01 and password and go straight to opening a browser and writing, as seen below for ```local host: 8888```  
+### HERE's THE TRICK. On your prior tab/window/terminal (especially for Macs) replace the ```localhost:8889``` with the local host that your computer TELLS YOU. Then enter your username@neuralabccs01 and password and go straight to opening a browser and writing, as seen below for ```localhost:8888```  
 
 To end forwarding, simply cancel the running process with ```ctrl-c```
 
