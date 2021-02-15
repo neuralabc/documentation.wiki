@@ -9,6 +9,10 @@ Note: Not necessary on the lab computers
 
 ```sudo apt install tmux```
 
+For mac users: 
+
+```brew install tmux```
+
 ### General commands
 ```tmux new```     ->   starts new session
 
