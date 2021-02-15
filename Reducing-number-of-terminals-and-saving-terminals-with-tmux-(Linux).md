@@ -13,6 +13,10 @@ For mac users:
 
 ```brew install tmux```
 
+To install homebrew (think open-source java): 
+
+```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" ```
+
 ### General commands
 ```tmux new```     ->   starts new session
 
