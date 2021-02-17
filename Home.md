@@ -10,7 +10,7 @@ We are currently using KDE Neon for the lab machines, which comes with loads of 
 
 As of now, existing users need to add an alias to their .bashrc file. After logging out and back in, the tmux command should work as expected, including setting up tunnels for [jupyter lab / notebook](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)!.
 
-Edit the file ~/.bashrc with your favourite editor, e.g.,: ```kwrite ~/.bashrc``` and add the following line to the end:
+Edit the file ~/.bashrc with your favourite editor, e.g.,: ```kwrite ~/.bashrc``` or ```nano .bashrc``` and add the following line to the end:
 ```
 alias tmux="loginctl enable-linger; systemd-run --user --scope tmux"
 ```
