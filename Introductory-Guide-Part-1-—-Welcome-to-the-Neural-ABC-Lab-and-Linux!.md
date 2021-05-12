@@ -161,7 +161,7 @@ a. To remove an empty file = ``rmdir FILE_NAME``
 
 b. To create a new file (similar to touch mentioned earlier) = ``mkdir FILE_NAME``
 
-16) To exit from, use: ```control c, control c``` — this serves to wipe the memory and log out all of everything. 
+16) To exit from your files in ssh, use: ```control c, control c``` — this serves to wipe the memory and log out all of everything. 
 Can also use ``exit``, if all kernels on Jupyter notebook are closed.
 
 **_What is Jupiter Notebook?_**
