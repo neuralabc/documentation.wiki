@@ -161,6 +161,9 @@ a. To remove an empty file = ``rmdir FILE_NAME``
 
 b. To create a new file (similar to touch mentioned earlier) = ``mkdir FILE_NAME``
 
+16) To exit from, use: ```control c, control c``` — this serves to wipe the memory and log out all of everything. 
+Can also use ``exit``, if all kernels on Jupyter notebook are closed.
+
 **_What is Jupiter Notebook?_**
 
 One can think of Jupiter notebook as a platform for running Python code. Where does the script in Python code live? It’s saved on my computer on my root folder. Files are organized in a hierarchical structure (like roots of a tree). The biggest structure is known as the root. However, one can also file save as wherever you want (creating other paths to get to all your stored data).
