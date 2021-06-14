@@ -21,4 +21,7 @@
 11. **MRtrix3 is ready to use!**
 	
 ## Useful Links
-List of commands: [https://mrtrix.readthedocs.io/en/latest/reference/commands_list.html (https://mrtrix.readthedocs.io/en/latest/reference/commands_list.html)
+> List of commands: [https://mrtrix.readthedocs.io/en/latest/reference/commands_list.html](https://mrtrix.readthedocs.io/en/latest/reference/commands_list.html)
+
+
+
