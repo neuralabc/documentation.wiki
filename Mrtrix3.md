@@ -6,7 +6,6 @@
 ---
 ### For Windows Download Through MSYS2
 > Following steps from MYSY2 Link: [https://www.msys2.org/](https://www.msys2.org/)
->> All Steps are within this link.
 1. **Download** installer: `msys2-x86_64-20210604.exe`
 2. **Run** the installer (*Requires 64 bit Windows 7 or newer*) and download to preferred folder.
 3. When installation is complete **run “MSYS2 64bit”**.
