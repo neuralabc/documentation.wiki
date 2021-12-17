@@ -48,6 +48,14 @@ Under DNS, add the values:
 
 Click on OK, and SAVE your settings. Disconnect and Reconnect YOUR WIFI NOW (only need to do so once)
 
+#### Linux-based setup
+
+1. You will need the `network-manager-fortisslvpn-gnome` (or your linux flavour variant) and `openfortivpn`, install with `apt-get install`
+2. You will likely need to restart the network manager, on Ubuntu-based systems: `sudo service NetworkManager restart`
+3. If not using gnome >=19.04 create a new vpn and customize the settings described above as you usually would
+4. If using gnome >=19.04, edit with `nm-connection-editor`
+  - vpn config files are available in `/etc/NetworkManager/system-connections` if you need to set them manually
+
 Then, sign into your account (NETNAME and password) from home. To access the computer system from a personal laptop or at home, go onto your konsole(Linux) or Terminal (Mac) and write:
 ``ssh your_file_lab_name@neuralabccs01``
 Then type in your password. 
