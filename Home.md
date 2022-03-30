@@ -15,5 +15,13 @@ Edit the file ~/.bashrc with your favourite editor, e.g.,: ```kwrite ~/.bashrc``
 alias tmux="loginctl enable-linger; systemd-run --user --scope tmux"
 ```
 
+This may not be necessary on some systems (as they get updated) and is in a bit of flux. If, after adding the alias, logging out, and logging back in, you receive the following error: 
+```
+tmux
+Failed to create bus connection: No such file or directory
+```
+
+then you can use `which tmux` to identify the location of tmux and run it directly. Or, you can comment out the line in your .bashrc by placing a `#` as the first character.
+
 # Applying ANTs Transforms
 https://github.com/neuralabc/documentation/wiki/antsApplyTransforms----Forward-and-inverse-warps-for-warping-images
