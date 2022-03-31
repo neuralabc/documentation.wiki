@@ -23,5 +23,10 @@ Failed to create bus connection: No such file or directory
 
 then you can use `which tmux` to identify the location of tmux and run it directly. Or, you can comment out the line in your .bashrc by placing a `#` as the first character.
 
+If neither of these approaches results in a persistent tmux session, please:
+1. contact your friendly support staff, since you won't be able to do this without root access!
+2. do a quick check of `/etc/systemd/logind.conf` and set `KillUserProcesses=no`
+3. restart systemd-logind.service `sudo systemctl restart systemd-logind`
+
 # Applying ANTs Transforms
 https://github.com/neuralabc/documentation/wiki/antsApplyTransforms----Forward-and-inverse-warps-for-warping-images
