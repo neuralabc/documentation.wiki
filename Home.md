@@ -1,6 +1,9 @@
 Welcome to the documentation wiki!
 This page provides access to all documentation for processes and software used within NeuralABC.
 
+# Essential resources
+- [Neuroanatomy and Neuroscience Resources](https://github.com/neuralabc/documentation/wiki/Neuroanatomy-and-Neuroscience-Resources-(basics--))
+
 # Working with the machines in the lab
 ## A comprehensive overview
 [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
