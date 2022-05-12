@@ -6,7 +6,7 @@ This page provides access to all documentation for processes and software used w
 
 # Working with the machines in the lab
 ## A comprehensive overview
-[Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
+- [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
 ## Running processes while logged out
 We are currently using KDE Neon for the lab machines, which comes with loads of benefits and a few drawbacks. One drawback is that the current implementation of systemd does not play very well with our logins and logouts and, without going into any [details](https://github.com/gdevenyi/neuralabc_ansible/commit/cf63bd387bc216e74c3fc2c1ecd0478eaa68e4be), it means that running processes and analyses when you are not physically logged in is more difficult than just running it inside a tmux session [(what is tmux?)](https://linuxize.com/post/getting-started-with-tmux/). See [here](https://github.com/neuralabc/documentation/wiki/Reducing-number-of-terminals-and-saving-terminals-with-tmux-(Linux)) for a lab-based overview of tmux. 
 
