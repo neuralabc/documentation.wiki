@@ -3,6 +3,7 @@ This page provides access to all documentation for processes and software used w
 
 # Essential resources
 - [Neuroanatomy and Neuroscience Resources](https://github.com/neuralabc/documentation/wiki/Neuroanatomy-and-Neuroscience-Resources-(basics--))
+- Interactive functional networks on the web [Neurosynth](https://www.neurosynth.org/)
 
 # Working with the machines in the lab
 ## A comprehensive overview
