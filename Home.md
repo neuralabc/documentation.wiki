@@ -5,6 +5,9 @@ This page provides access to all documentation for processes and software used w
 - [Neuroanatomy and Neuroscience Resources](https://github.com/neuralabc/documentation/wiki/Neuroanatomy-and-Neuroscience-Resources-(basics--))
 - Interactive functional networks on the web [Neurosynth](https://www.neurosynth.org/)
 
+# Useful code snippets and descriptions
+- [Generating parcels and computing summaries for subsequent analysis](https://github.com/neuralabc/documentation/wiki/Generating-parcels-and-computing-summaries-for-subsequent-analysis)
+
 # Working with the machines in the lab
 ## A comprehensive overview
 - [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
