@@ -7,6 +7,7 @@ This page provides access to all documentation for processes and software used w
 
 # Useful code snippets and descriptions
 - [Generating parcels and computing summaries for subsequent analysis](https://github.com/neuralabc/documentation/wiki/Generating-parcels-and-computing-summaries-for-subsequent-analysis)
+- [Bayesian analyses with pymc3](https://github.com/neuralabc/documentation/wiki/Bayesian-data-analysis-with-pymc3)
 
 # Working with the machines in the lab
 ## A comprehensive overview
