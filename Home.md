@@ -9,6 +9,9 @@ This page provides access to all documentation for processes and software used w
 - [Generating parcels and computing summaries for subsequent analysis](https://github.com/neuralabc/documentation/wiki/Generating-parcels-and-computing-summaries-for-subsequent-analysis)
 - [Bayesian analysis with pymc3](https://github.com/neuralabc/documentation/wiki/Bayesian-data-analysis-with-pymc3)
 
+# Resources for New Students
+- [Getting Keys and PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
+
 # Working with the machines in the lab
 ## A comprehensive overview
 - [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
