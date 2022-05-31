@@ -12,6 +12,9 @@ This page provides access to all documentation for processes and software used w
 # Resources for New Students
 - [Getting Keys and PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
 
+# Experimental setups, code, and instructions
+- [SPFT (Sequential Pinch-Force Task)](https://github.com/neuralabc/documentation/wiki/Sequential-Pinch-Force-Task-(SPFT))
+
 # Working with the machines in the lab
 ## A comprehensive overview
 - [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
