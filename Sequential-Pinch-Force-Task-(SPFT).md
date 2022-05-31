@@ -9,8 +9,8 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 
 **To run a SPFT experiment with the right hand:**
 1. Open the config file to check or edit the inputs.
-# You may delete or add blocks and trials to the experiment.
-# You may also edit the sequences that will be followed.
+- You may delete or add blocks and trials to the experiment.
+- You may also edit the sequences that will be followed.
 2. Ensure that the config file says `valuesLeft`, as `valuesRight` will not work!
 For example:
 blocks:
