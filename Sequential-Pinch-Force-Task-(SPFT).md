@@ -33,6 +33,17 @@ Once java opens:
 
 10. For the experiment to begin, press `5` 
 
+# Altering the display of the bars
+When running the SPFT experiment with the right hand, you might want to change the display of the bars - leaving the reference bar to the left of the participant and the force bar to the right.
 
+To do this, you have to:
+1. Open command prompt, type `cd`, and press `enter`
+
+2. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
+
+3. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+
+4. Type `java -jar -Dspft.ui.bars.referenceOutside=true spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+ 
 # Some other heading
 ## Some other subheading
