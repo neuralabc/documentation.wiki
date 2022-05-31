@@ -12,8 +12,9 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 - You may delete or add blocks and trials to the experiment.
 - You may also edit the sequences that will be followed.
 2. Ensure that under sequences the config file says `valuesLeft`, as `valuesRight` will not work!
+- By program design, if only a single hand is used (unimanual mode) then `valuesLeft` is the only valid way to present sequences
 
-Once the config file is ready to use, you have to open java:
+Once the config file is ready to use, you have to open java (ensure that java 17 is installed):
 
 3. Open command prompt, type `cd`, and press `enter`
 
@@ -21,17 +22,19 @@ Once the config file is ready to use, you have to open java:
 
 5. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
-Once java opens:
+Once the spft-java program starts, a control window will popup:
 
 6. Load the config file `SPFT_R_testing.yml`
 
 7. Write the participant id and press `enter`
 
-8. Enable the `left force device` while keeping the right force device disabled, set the `left MVC` to 5000, and press `enter`
+8. Enable the `left force device` while keeping the right force device disabled, set the `left MVC` to the participant's maximum voluntary contraction (in units output from the device), and press `enter`
+- When testing, 5000 is a reasonable MVC value for most people to be able to control the bar
 
 9. Click on `start`
 
-10. For the experiment to begin, press `5` 
+10. For the experiment to begin, press `5`
+- This is a `trigger` value that is used to initiate the start of the experiment and, if this is conducted within the scanner, collect the timestamp of the fMRI triggers so that the behavioural data can be synchronised with the fMRI data 
 
 # Altering the display of the bars
 When running the SPFT experiment with the right hand, you might want to change the display of the bars - leaving the reference bar to the left of the participant and the force bar to the right.
