@@ -15,12 +15,12 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 For example:
 blocks:
   - name: "block1"
-    instructions: "Block1 starting"
-    instructionsDuration: 2000
-    feedback: "Block1 finished"
-    feedbackDuration: 2000
-    interTrialInterval: 1000
-    trials:
+   -instructions: "Block1 starting"
+   -instructionsDuration: 2000
+   -feedback: "Block1 finished"
+   -feedbackDuration: 2000
+   -interTrialInterval: 1000
+   -trials:
       - name: "1_LRN"
         sequenceRef: "pulse"
 sequences:
