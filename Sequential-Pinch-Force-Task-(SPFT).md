@@ -35,6 +35,7 @@ Once the spft-java program starts, a control window will popup:
 
 10. For the experiment to begin, press `5`
 - This is a `trigger` value that is used to initiate the start of the experiment and, if this is conducted within the scanner, collect the timestamp of the fMRI triggers so that the behavioural data can be synchronised with the fMRI data 
+- In the config file the trigger is determined by `triggers: ["5" ]`
 
 # Altering the display of the bars
 When running the SPFT experiment with the right hand, you might want to change the display of the bars - leaving the reference bar to the left of the participant and the force bar to the right.
