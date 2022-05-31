@@ -12,7 +12,7 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 - You may delete or add blocks and trials to the experiment.
 - You may also edit the sequences that will be followed.
 2. Ensure that under sequences the config file says `valuesLeft`, as `valuesRight` will not work!
-Once the config file is ready to use, you have to open java:
+- Once the config file is ready to use, you have to open java:
 1. Open command prompt, type `cd` and press `enter`
 2. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
 3. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
