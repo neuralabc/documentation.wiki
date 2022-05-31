@@ -12,8 +12,8 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 - You may delete or add blocks and trials to the experiment.
 - You may also edit the sequences that will be followed.
 2. Ensure that the config file says `valuesLeft`, as `valuesRight` will not work!
-For example:
-blocks:
+- For example:
+- blocks:
   - name: "block1"
    -instructions: "Block1 starting"
    -instructionsDuration: 2000
