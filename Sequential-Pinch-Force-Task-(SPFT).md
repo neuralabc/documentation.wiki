@@ -14,10 +14,16 @@ This is what you need to do when you are running a SPFT experiment in the lab!
 2. Ensure that under sequences the config file says `valuesLeft`, as `valuesRight` will not work!
 
 Once the config file is ready to use, you have to open java:
-1. Open command prompt, type `cd` and press `enter`
-2. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
-3. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+3. Open command prompt, type `cd`, and press `enter`
+4. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
+5. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
+Once java opens:
+6. Load the config file `SPFT_R_testing.yml`
+7. Write the participant id and press `enter`
+8. Enable the `left force device` while keeping the right force device disabled, set the `left MVC` to 5000, and press `enter`
+9. Click on `start`
+10. For the experiment to begin, press `5` 
 
 
 # Some other heading
