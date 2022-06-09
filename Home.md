@@ -15,6 +15,9 @@ This page provides access to all documentation for processes and software used w
 # Experimental setups, code, and instructions
 - [SPFT (Sequential Pinch-Force Task)](https://github.com/neuralabc/documentation/wiki/Sequential-Pinch-Force-Task-(SPFT))
 
+# Data manipulation and storage
+- [Dicom to BIDS format conversion](https://github.com/neuralabc/documentation/wiki/Converting-dicom-to-BIDS-format-.nii.gz---a-walkthrough)
+
 # Working with the machines in the lab
 ## A comprehensive overview
 - [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
