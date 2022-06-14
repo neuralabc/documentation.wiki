@@ -11,6 +11,8 @@ This page provides access to all documentation for processes and software used w
 
 # Resources for New Students
 - [Getting Keys and PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
+- Applying for travel awards (Graduate Students)
+  - [Departmental/Faculty/University](https://github.com/neuralabc/documentation/wiki/Travel-awards)
 
 # Experimental setups, code, and instructions
 - [SPFT (Sequential Pinch-Force Task)](https://github.com/neuralabc/documentation/wiki/Sequential-Pinch-Force-Task-(SPFT))
