@@ -48,6 +48,3 @@ To do this, you have to:
 3. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
 4. Type `java -jar -Dspft.ui.bars.referenceOutside=true spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
- 
-# Some other heading
-## Some other subheading
