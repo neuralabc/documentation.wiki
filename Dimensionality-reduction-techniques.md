@@ -14,3 +14,8 @@ From the original set of features, PCA extracts a smaller set of features called
 ![PCA in action](https://i.stack.imgur.com/Q7HIP.gif)
 
 In this example, we have a dataset with two features. Say we wanted to reduce the data to just one feature. We need to find the combination of the two features that maximizes the variance of the data. Here, we can represent each combination as a vector. The gif cycles through different combinations by rotating the vector. The combination the most variance is the one that minimizes the mean squared error between the vector-line and the data points. It occurs when the rotating line segment aligns with the two shorten lines on the left and right fringes.
+
+  
+  
+  
+Now, let's write up an example in Jupyter Notebook:
