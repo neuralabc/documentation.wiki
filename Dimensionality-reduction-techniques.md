@@ -1,4 +1,6 @@
 [draft version]
+[I need to learn how to be more clear and concise when explaining]
+
 
 When handling large, high-dimensional datasets with many features, one frequently encounters the **Curse of Dimensionality**:  data points become sparser in higher dimensions. This is a problem because when there are insufficient data points for each dimension, we may overfit the data. 
 
