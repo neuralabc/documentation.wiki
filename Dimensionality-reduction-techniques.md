@@ -6,3 +6,6 @@ The solution is to reduce the number of dimensions in our data. There are many d
 
 
 From the original set of features, PCA extracts a smaller set of features called the *Principal Components* of the data. Each principal component is a weighted combination of each of the original features.
+
+
+![](https://i.stack.imgur.com/Q7HIP.gif)
