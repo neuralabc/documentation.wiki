@@ -1,4 +1,5 @@
 # Overview
+Description for the spft-java program and its usage [spft-java](https://github.com/neuralabc/spft-java)
 
 # Task code and program
 - the task is distributed as a compiled java `.jar` file, which can be run on any computer (linux, windows, mac) with java 17
