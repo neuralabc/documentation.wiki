@@ -51,7 +51,7 @@ b) modalityLabel: mandatory field: It is a mandatory field. It describes the mod
 
 c) customLabels: optional: For some acquisitions, you need to add information in the file name. For resting state fMRI, it is usually task-rest. In my case, I had the one for fMRI, task-rest.
 
-d) criteria: mandatory: dcm2bids will try to match the sidecars[1](https://unfmontreal.github.io/Dcm2Bids/docs/how-to/create-config-file/#fn:1) of dcm2niix to the descriptions of the configuration file. The values you enter inside the criteria dictionary are patterns that will be compared to the corresponding key of the sidecar. The pattern matching is shell-style. It's possible to use wildcard `*`, single character `?` You can enter several criteria. All criteria must match for a description to be linked to a sidecar.
+d) criteria: mandatory: dcm2bids will try to match the sidecars of dcm2niix to the descriptions of the configuration file. The values you enter inside the criteria dictionary are patterns that will be compared to the corresponding key of the sidecar. The pattern matching is shell-style. It's possible to use wildcard `*`, single character `?` You can enter several criteria. All criteria must match for a description to be linked to a sidecar.
 For more information, you can look into the (https://www.gnu.org/software/bash/manual/html_node/Pattern-Matching.html)
 
 e) sidecarchanges: Optional field to change or add information in a sidecar.
