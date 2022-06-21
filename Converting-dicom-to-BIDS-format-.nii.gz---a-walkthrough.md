@@ -2,7 +2,7 @@
 ## Introduction:
 The Brain Imaging Data Structure (BIDS) is a standard format that is used to organize neuro-imaging and behavioral data. This is a simple and easy method to adopt. All the data that come off the scanner are converted to NIFTI and JSON files, organized into a specific directory schema, and labeled following a precise naming convention and this structure will help researchers to share data among themselves and interpret it better. The BIDS standard uses file formats compatible with existing software, unifies most practices already common in the field, and captures the metadata necessary for most common data processing operations. 
 You can click this link to follow the paper for more information: 
-> https://www.nature.com/articles/sdata201644
+> [https://www.nature.com/articles/sdata201644]
 ## Steps to create the BIDS structure:
 1.  To start with the whole process, you need to first check for dependencies. You will need Python 3.7 or above to run dcm2bids properly.
 (If you are unsure what to install between Anaconda and Miniconda read this [section ](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda) to help you choose.)
@@ -10,13 +10,13 @@ You can click this link to follow the paper for more information:
 `conda install -c -forge dcm2bids`
 `conda install -c -forge dcm2niix`
 3. Create environment.yml - dedicated environment file. Open a text document and save the following with .yml extension (The name: key refers to the name of the dedicated environment. You will have to use this name to activate your environment and use software installed inside. The name is arbitrary, you can name it however you want. The channels: key tells conda where to look for the declared dependencies. The dependencies: key lists all the dependencies to be installed inside the environment. If you are creating an environment for your analysis project, this is where you would list other dependencies such as nilearn, pandas, and especially as pip since you don't want to use the pip outside of your environment Note that we specify python>=3.7 to make sure the requirement is satisfied for dcm2bids as the newer version of dcm2bids may face issue with Python 3.6 and below)
-`name: dcm2bids
-channels:
-- conda-forge
-dependencies:
-- python>=3.7
-- dcm2niix
-- dcm2bids`
+`name: dcm2bids`
+`channels:`
+`- conda-forge`
+`dependencies:`
+`- python>=3.7`
+`- dcm2niix`
+`- dcm2bids`
 4. Open a terminal and go in the directory where you put the environment.yml run this command:
 `conda env create –file environment.yml`
 5. Activate environment: 
