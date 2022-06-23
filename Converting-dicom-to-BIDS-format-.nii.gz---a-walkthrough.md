@@ -30,9 +30,8 @@ you can mention the output directory where you want the scaffolding to happen to
 8. `dcm2bids _helper --helper` will help us to find out what all we need to run the dcm2bids_helper command for the reconstruction from dicom to bids structure.
 
 9. Scaffold_directory will also have another folder called tmp_dcm2bids/helper which will have all the output of the data in NIFTI and their respective JSON files known as sidecars. (For each acquisition, dcm2niix creates an associated .json file, containing information from the dicom header. These are known as sidecars. These are the sidecars that dcm2bids uses to filter the groups of acquisitions.) These sidecars contain the information as metadata ( in the form of Description and Level Keys) that the scanner has provided which in the case here is a Phillips Achieva 3T.
-10. Phillips scanners do not provide slicetiming(ascending, descending, interleaved) information in the dicoms so, it is not possible to further pre-process fMRI data that is there within the BIDS, by slicetime correction process. Hence you must add this in the sidecars. In this case, this information was provided by the MR Technician. If you know the Repetition Time (TR) of the pulse sequence used during fMRI and #slices and the slice order, you can calculate the slice order. I used a small Matlab code to get the timing for 47 slices interleaved ascending and added the description inside the fMRI JSON file.  
 
-11. Next we need to manually build our configuration file of descriptions for all the data that we have, called dcm2bids_config.json This must be in JSON format. This is generally put in code/dcm2bids_config.json 
+10. Next we need to manually build our configuration file of descriptions for all the data that we have, called dcm2bids_config.json This must be in JSON format. This is generally put in code/dcm2bids_config.json 
 This is a long step. First, you need to check these already-created JSON files for finding unique keys to pair up with our config file. Why?  you must go through their sidecar files to find unique identifiers for one acquisition you want to BIDSify.  
 You can check the difference in two JSON sidecars by 
 
@@ -56,9 +55,12 @@ For more information, you can look into the (https://www.gnu.org/software/bash/m
 
 e) sidecarchanges: Optional field to change or add information in a sidecar.
 
-f) IntendedFor: Optional field to add an IntendedFor entry in the sidecar of a fieldmap. Just put the index or a list of indices of the description(s) that's intended for. Python index begins at 0 so in the example, 1 means it is intended for task-rest_bold . 
+f) IntendedFor: Optional field to add an IntendedFor entry in the sidecar of a fieldmap. Just put the index or a list of indices of the description(s) that's intended for. Python index begins at 0 so in the example, 1 means it is intended for task-rest_bold.
 
-12. After the dcm2bids_config.json is ready make sure you have it in proper JSON format as you might get the error “Unexpected UTF-8 BOM error. To resolve this error, you can put you config file format in any online JSON validator and check for errors if you are not sure.
+g) Phillips scanners do not provide slicetiming(ascending, descending, interleaved) information in the dicoms so, it is not possible to further pre-process fMRI data that is there within the BIDS, by slicetime correction process. Hence you must add this as sidecarChanges. In this case, this information was provided by the MR Technician. If you know the Repetition Time (TR) of the pulse sequence used during fMRI and #slices and the slice order, you can calculate the slice order. I used a small Matlab code to get the timing for 47 slices interleaved ascending and added the description inside the fMRI JSON file.  
+ 
+
+11. After the dcm2bids_config.json is ready make sure you have it in proper JSON format as you might get the error “Unexpected UTF-8 BOM error. To resolve this error, you can put you config file format in any online JSON validator and check for errors if you are not sure.
 13. Final step is to run the dcm2bids command, which will create a directory that will be named after the argument specified for -p, and put the BIDSified data in it. Make sure the subject id is without `_` and `-`, it will give you warning as BIDS do not support underscore or hyphen in their naming convention.
 
 `dcm2bids -d path/to/source/data -p subject_id -c path/to/config/file.json -o output directory`
