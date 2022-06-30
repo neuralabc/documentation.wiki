@@ -1,5 +1,10 @@
 # Installing Mrtrix3
 ---
+__MRtrix3 is now available as a conda package and easily installable once you have anaconda up and running.__ 
+- `conda install -c mrtrix3 mrtrix3`
+
+--- Older advice specific to Windows follows ---
+
 > MRtrix3 Download Link: https://www.mrtrix.org/download/
 
 ## Installing **MRtrix3** on **Windows**
