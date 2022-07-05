@@ -11,7 +11,7 @@ When facing a difficult problem, it is often useful to start asking yourself que
 While seemingly counterintuitive, this retroactive thinking procedure often helps to clarify the logical flow of the question at hand, which in turn, might just help with data analysis by providing insight into the steps that are necessary in order to answer that question (it also may serve you well in your attempt to maintain any remaining sanity!). 
 
 Then, think to yourself: "What codes/functions/steps can I use to get from point A in this logical procedure to point B?". Here, either refer to reference notes (such as the ones found in this document) or on online resources. If all else seems confusing, don't feel shy to ask an expert for help; _but remember the Golden Rule_:
-"Ask Grad Students/Francis first. Ask Dr. Steele after." 
+"Look up stuff online. Then ask Grad Students. Then ask Dr. Steele." 
 
 Below are some web sources (and a few actual human Concordia resources) that might be useful in your quest to explore the awesomeness that is the human brain:
 
