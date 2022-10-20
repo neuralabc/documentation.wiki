@@ -1,7 +1,7 @@
 # General Format
 ## Open a NEW Terminal and ssh to the server or workstation by:
 ### Logging in through the VPN (i.e., when off-campus)
-> ```ssh user@hostname``` i.e ```ssh username@neuralabccs01```. Then add password
+```ssh user@hostname``` i.e ```ssh username@neuralabccs01```. Then enter password
 
 ### When logging in without the VPN (i.e., on-campus)
 You will likely need to add the `.concordia.ca` identifier to the end of the hostname
@@ -16,9 +16,9 @@ Load the anaconda environment (and any others that you need!)
 
 Start the jupyter notebook AND/OR (but mostly OR) jupyter lab kernel (_this can be done within a tmux session to allow you to log out while keeping the kernel running_).
 
-```jupyter notebook --port=8889 --no-browser```
+~~`jupyter notebook --port=8889 --no-browser`~~ (deprecated)
 
-```jupyter lab --port=8889 --no-browser```
+`jupyter lab --port=8889 --no-browser`
 
 ### On your local computer, open a new terminal and forward the port for your browser to use
 Local address:port is listed first, then remote address:port (i.e., to <-- from)
