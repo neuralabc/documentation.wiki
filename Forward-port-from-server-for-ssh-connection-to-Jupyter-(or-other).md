@@ -1,9 +1,13 @@
 # General Format
-### Open a NEW Terminal and ssh to the server or workstation by:
-```ssh user@hostname``` i.e ```ssh username@neuralabccs01```. Then add password
+## Open a NEW Terminal and ssh to the server or workstation by:
+### Logging in through the VPN (i.e., when off-campus)
+> ```ssh user@hostname``` i.e ```ssh username@neuralabccs01```. Then add password
 
-Navigate your root to where you will be working with jupyter notebook
+### When logging in without the VPN (i.e., on-campus)
+You will likely need to add the `.concordia.ca` identifier to the end of the hostname
+`ssh username@neuralabccs01.concordia.ca`
 
+### Navigate your root to where you will be working with jupyter notebook
 ```cd directory_to_work```
 
 Load the anaconda environment (and any others that you need!)
@@ -40,7 +44,7 @@ When you are finished, find the running process id in your local computer (linux
 Then kill your remote jupyter kernel by (if you logged out) logging back in, re-opening the tmux session, and typing ```ctrl-c ctrl-c```
 
 # Extra
-### Comprehensive how-tos for port forwarding magic
+## Comprehensive how-tos for port forwarding magic
 https://thedatafrog.com/en/remote-jupyter-notebooks/
 https://www.blopig.com/blog/2018/03/running-jupyter-notebook-on-a-remote-server-via-ssh/
 
