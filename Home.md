@@ -21,6 +21,8 @@ This page provides access to all documentation for processes and software used w
 - [Dicom to BIDS format conversion](https://github.com/neuralabc/documentation/wiki/Converting-dicom-to-BIDS-format-.nii.gz---a-walkthrough)
 
 # Working with the machines in the lab
+## Using the VPN
+- [Setting up VPN access to lab computers](https://github.com/neuralabc/documentation/wiki/VPN-Access)
 ## A comprehensive overview
 - [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
 ## Running processes while logged out
