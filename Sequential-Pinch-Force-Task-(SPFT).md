@@ -19,9 +19,9 @@ Once the config file is ready to use, you have to open java (ensure that java 17
 
 3. Open command prompt, type `cd`, and press `enter`
 
-4. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
+4. Copy the address of the folder that contains the spft-1.3-SNAPSHOT-jar-with-dependencies file and press `enter`
 
-5. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+5. Type `java -jar spft-1.3-SNAPSHOT-jar-with-dependencies.jar`
 
 Once the spft-java program starts, a control window will popup:
 
@@ -44,8 +44,8 @@ When running the SPFT experiment with the right hand, you might want to change t
 To do this, you have to:
 1. Open command prompt, type `cd`, and press `enter`
 
-2. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
+2. Copy the address of the folder that contains the spft-1.3-SNAPSHOT-jar-with-dependencies file and press `enter`
 
 3. Type `java -jar spft-1.3-SNAPSHOT-jar-with-dependencies.jar`
 
-4. Type `java -jar -Dspft.ui.bars.referenceOutside=true spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+4. Type `java -jar -Dspft.ui.bars.referenceOutside=true spft-1.3-SNAPSHOT-jar-with-dependencies.jar`
