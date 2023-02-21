@@ -46,6 +46,6 @@ To do this, you have to:
 
 2. Copy the address of the folder that contains the spft-1.0-SNAPSHOT-jar-with-dependencies file and press `enter`
 
-3. Type `java -jar spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
+3. Type `java -jar spft-1.3-SNAPSHOT-jar-with-dependencies.jar`
 
 4. Type `java -jar -Dspft.ui.bars.referenceOutside=true spft-1.0-SNAPSHOT-jar-with-dependencies.jar`
