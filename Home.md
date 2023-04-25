@@ -24,7 +24,10 @@ This page provides access to all documentation for processes and software used w
 ## Using the VPN
 - [Setting up VPN access to lab computers](https://github.com/neuralabc/documentation/wiki/VPN-Access)
 ## A comprehensive overview
-- [Working with the lab computers](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-to-Neural-ABC-Lab,-Jupiter-Notebook-and-Python-Coding)
+1. [Intro Guide: Welcome](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-Part-1-%E2%80%94-Welcome-to-the-Neural-ABC-Lab-and-Linux!)
+2. [Intro Guide: Python](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-Part-2-%E2%80%94-Introduction-to-Python-(CrashCourse))
+3. [Intro Guide: Additional Resources](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-Part-3--%E2%80%94-Cool-Resources-to-Help-EVERYONE)
+
 ## Running processes while logged out
 2022 Update: The **tmux mitigation steps listed below are no longer required**. Legacy details listed below for posterity, will be removed in future versions of this document.
 
