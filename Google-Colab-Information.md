@@ -11,34 +11,35 @@ Colab allows you to create notebooks to write and execute Python code in your br
 
 ## Pros and cons of Google Colab (and whether you should to use it or not)
 Positive points of Google Colab:
--        Very user-friendly, making it a great tool for exploration and learning how to code.
--        When typing code, an auto-complete feature is available. Also, a description of the different parameters of the function or method you are typing will also pop-up when you start typing parameters into the parentheses of a function or method.
--        As with other types of Google documents, Colab notebooks can be easily shared with others, meaning that multiple people can work on the same notebook. This also means that Colab notebooks can be used for example code that will be shared with others.
--        Since these notebooks are stored in Google Drive, it is not possible to lose them once they are saved.
--        Comes with many data science and machine learning libraries already preinstalled (unlike Jupyter Notebook). This means that if the libraries you want to use are already installed, you will only have to worry about importing them and that a person you share a notebook with should be able to run your notebook instantly without having to worry about installing the right libraries. If for some reason a particular library is not already installed, you can easily install it using either !pip install followed by the name of the library or !apt-get install followed by the name of the library. 
--        Hosted by Google, meaning you do not have to use your own computing power when running code.
--        Google’s network is extremely fast, meaning that it shouldn’t take too long to download a data file onto Colab.
--        Gives access to GPU (Graphics Processing Unit) and TPU (Tensor Processing Unit). The access to a TPU is particularly interesting because it is not possible to get one for your own computer.
+- Very user-friendly, making it a great tool for exploration and learning how to code.
+- When typing code, an auto-complete feature is available. Also, a description of the different parameters of the function or method you are typing will also pop-up when you start typing parameters into the parentheses of a function or method.
+- As with other types of Google documents, Colab notebooks can be easily shared with others, meaning that multiple people can work on the same notebook. This also means that Colab notebooks can be used for example code that will be shared with others.
+- Since these notebooks are stored in Google Drive, it is not possible to lose them once they are saved.
+- Comes with many data science and machine learning libraries already preinstalled (unlike Jupyter Notebook). This means that if the libraries you want to use are already installed, you will only have to worry about importing them and that a person you share a notebook with should be able to run your notebook instantly without having to worry about installing the right libraries. If for some reason a particular library is not already installed, you can easily install it using either !pip install followed by the name of the library or !apt-get install followed by the name of the library. 
+- Hosted by Google, meaning you do not have to use your own computing power when running code.
+- Google’s network is extremely fast, meaning that it shouldn’t take too long to download a data file onto Colab.
+- Gives access to GPU (Graphics Processing Unit) and TPU (Tensor Processing Unit). The access to a TPU is particularly interesting because it is not possible to get one for your own computer.
 
 Cons of Google Colab:
--        The resources available on Google Colab (e.g., the GPU or TPU) are limited so they might not always be available when you need them (this could occur if many people are already using the resources).
--        Not all libraries are preinstalled and those that are not will need to be reinstalled every time you open a new session.
--        Everything on Google Colab is part of the public domain, meaning that Colab shouldn’t be used when working with confidential data.
--        If you leave your Notebook inactive for too long, your computations might not be saved.   
--        Can run out of memory (so not ideal if working with very large datasets).
+- The resources available on Google Colab (e.g., the GPU or TPU) are limited so they might not always be available when you need them (this could occur if many people are already using the resources).
+- Not all libraries are preinstalled and those that are not will need to be reinstalled every time you open a new session.
+  - But any pip packages can be installed with `!pip install <PACKAGE>`
+- Everything on Google Colab is part of the public domain, meaning that Colab shouldn’t be used when working with confidential data.
+- If you leave your Notebook inactive for too long, your computations might not be saved.   
+- Can run out of memory (so not ideal if working with very large datasets).
 
 Both a pro and a con:
--        Code can be run for 24 hours without interruption (but no more than that).
+- Code can be run for 24 hours without interruption (but no more than that).
 
 ## Home Menu
 When you open Google Colab directly (for example from searching “Google Colab” in your search engine), a Home Menu appears and you will have the option to create a new notebook from there (bottom right corner of the menu), and see other recently opened notebooks. There is also a tab called Examples with example notebooks outlining different Google Colab features. Fun fact, these notebooks are interactive, meaning that anyone can modify them.
 
 Here is a small breakdown of the contents of these notebooks:
--       Overview of Colab features: discusses the different types of cells in Google Colab (code and text cells), convenience functions available (e.g., system aliases, Magics, tab-completion and exploring code – notice that the first two examples provide explanations that would work just as well in Jupyter as they do in Colab). The integration of Google Colab with Google Drive, which allows you to share, comment, and collaborate on a document/notebook with multiple people at once is also discussed.
--       Markdown Guide: text cells in Colab are formatted using Markdown, a simple markup language. This notebook outlines how to see the markdown source and rendered version of a text cell, how to format text cells using Markdown, different examples of markdown text as well as the differences between Colab markdown and other markdown dialects. Some useful references on the topic are also provided.
--       Charts in Colab: shows example code to create different types of charts in Colab. Most examples use matplotlib but other libraries are used as well.
--       External data: Drive, Sheets, and Cloud Storage: shows code to import and download files from your local file system in Colab, discusses how to access files from Google Drive when in Colab (with examples), how to create a Google Sheet with Python data and download data from a Google Sheet into Python, and how to use Google Colab with Google Cloud Storage.
--       Getting started with BigQuery: outlines the steps that need to be completed before starting with BigQuery, how to use BigQuery via Magics, through Google-Cloud BigQuery, and how to use BigQuery through pandas-gbq.
+- Overview of Colab features: discusses the different types of cells in Google Colab (code and text cells), convenience functions available (e.g., system aliases, Magics, tab-completion and exploring code – notice that the first two examples provide explanations that would work just as well in Jupyter as they do in Colab). The integration of Google Colab with Google Drive, which allows you to share, comment, and collaborate on a document/notebook with multiple people at once is also discussed.
+- Markdown Guide: text cells in Colab are formatted using Markdown, a simple markup language. This notebook outlines how to see the markdown source and rendered version of a text cell, how to format text cells using Markdown, different examples of markdown text as well as the differences between Colab markdown and other markdown dialects. Some useful references on the topic are also provided.
+- Charts in Colab: shows example code to create different types of charts in Colab. Most examples use matplotlib but other libraries are used as well.
+- External data: Drive, Sheets, and Cloud Storage: shows code to import and download files from your local file system in Colab, discusses how to access files from Google Drive when in Colab (with examples), how to create a Google Sheet with Python data and download data from a Google Sheet into Python, and how to use Google Colab with Google Cloud Storage.
+- Getting started with BigQuery: outlines the steps that need to be completed before starting with BigQuery, how to use BigQuery via Magics, through Google-Cloud BigQuery, and how to use BigQuery through pandas-gbq.
 
 The Home Menu also contains a tab called GitHub that will make it possible for you to input a GitHub URL and find code that is on GitHub, either under an organization’s or user’s name (yes, that means you can search for code on the lab’s GitHub page directly from Google Colab)! Under the Google Drive tab, you will be able to see all your Colab files that are also saved on to your Google Drive. Finally, the Home Menu contains a tab called Import allowing you to import files from your computer in Google Colab.
 
