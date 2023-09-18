@@ -25,7 +25,7 @@ NB: The following information derives from the work conducted by those at the fo
 * https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/ (REALLY GOOD RESOURCE FOR Tips and Tricks in Python)
 * As well as notes from Data Scientifique (Nov, 2019)
 
-###Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?**
+### Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?**
 
 To begin with, one can access the NeuralABC lab both using the computers in the stations (3 labs) at the university or at home. How can one access this at home? Well, using a VPN of course. To set up VPN, follow these steps (based on a real email from IITS Concordia 2019 and 2020):
 
