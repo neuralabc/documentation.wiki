@@ -25,30 +25,29 @@ NB: The following information derives from the work conducted by those at the fo
 * https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/ (REALLY GOOD RESOURCE FOR Tips and Tricks in Python)
 * As well as notes from Data Scientifique (Nov, 2019)
 
-**Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?**
+###Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?**
 
 To begin with, one can access the NeuralABC lab both using the computers in the stations (3 labs) at the university or at home. How can one access this at home? Well, using a VPN of course. To set up VPN, follow these steps (based on a real email from IITS Concordia 2019 and 2020):
 
-1. Download the VPN from the Forticlient website: https://forticlient.com/downloads
-2. Click on the gear in the top right corner -> Add a new Connection
-3. Then for VPN select: SSL-VPN
-4. Add settings:
+**Windows and Mac VPN Setup**
+
+1. In order to access the VPN download log into your Concordia account on the following website: https://takeme2.concordia.ca/index.html?app=vpn
+2. Check off all the boxes and submit the user acceptance form by clicking "I agree"
+3. Select the Forticlient VPN Download that corresponds to your operating system (Linux, Windows or Mac)
+4. Once the installation package is downloaded, download the Forticlient software onto your computer
+5.a. On Windows click on the 3 bars to the right of "VPN Name" -> Add a new connection.
+  b. Mac click on remote connection -> the 3 bars to the right of "VPN Name" -> add new connection.
+6. Enter the following settings:
+* VPN: SSL-VPN
 * Connection Name: Concordia VPN
-* Description select: (blank)
-* Remote Gateway type: vpn.concordia.ca
-* Customize port type: 443
-* Client Certificate select: None
-* Authentication select: Prompt on login (click on that) 
+* Description: (leave blank)
+* Remote Gateway: vpn.concordia.ca
+* Check Box for "Customize port" then enter: 443
+* Check Box for "Enable Single Sign On (SSO) for VPN Tunnel"
+* Do not check box for "Use external browser as user-agent for saml user authentication"
 * Hit Save
 
-Following these steps, click on network and add the following information (under advanced settings):
-
-Under DNS, add the values:
-132.205.7.51 and 132.205.1.1 (in DNS servers under iPv4 or iPv6 addresses) and concordia.ca (under Search Domains)
-
-Click on OK, and SAVE your settings. Disconnect and Reconnect YOUR WIFI NOW (only need to do so once)
-
-#### Linux-based setup
+**Linux-based VPN setup**
 
 1. You will need the `network-manager-fortisslvpn-gnome` (or your linux flavour variant) and `openfortivpn`, install with `apt-get install`
 2. You will likely need to restart the network manager, on Ubuntu-based systems: `sudo service NetworkManager restart`
@@ -56,7 +55,7 @@ Click on OK, and SAVE your settings. Disconnect and Reconnect YOUR WIFI NOW (onl
 4. If using gnome >=19.04, edit with `nm-connection-editor`
   - vpn config files are available in `/etc/NetworkManager/system-connections` if you need to set them manually
 
-Then, sign into your account (NETNAME and password) from home. To access the computer system from a personal laptop or at home, go onto your konsole(Linux) or Terminal (Mac) and write:
+Then, **sign into your account** (NETNAME and password) from home. To access the computer system from a personal laptop or at home, go onto your konsole(Linux) or Terminal (Mac/Windows) and write:
 ``ssh your_file_lab_name@neuralabccs01``
 Then type in your password. 
 
