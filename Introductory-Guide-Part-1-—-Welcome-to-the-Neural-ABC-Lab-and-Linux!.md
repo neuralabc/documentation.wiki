@@ -1,4 +1,4 @@
-Introductory Guide to Neural ABC Lab, Jupiter Notebook and Python Coding
+Introductory Guide to Neural ABC Lab, Jupyter Lab Notebook and Python Coding
 
 ## Hello World! Welcome to the Neural ABC(Architecture, Behaviour and Connectivity) laboratory led by Dr. Christopher Steele!
 
@@ -10,7 +10,7 @@ We hope that you find this resource useful!
 
 The guide is separated into the following chapters (with the hope that more sections will by added by lab members over time):
 
-1. Getting you started: What are Linux commands and Jupyter Notebook? 
+1. Getting you started: What are Linux commands and Jupyter Lab Notebook? 
 2. What is Python? How do I use it?
 3. Reference sites for modules, functions, and other pages or "what do I do now?"
 
@@ -25,7 +25,7 @@ NB: The following information derives from the work conducted by those at the fo
 * https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/ (REALLY GOOD RESOURCE FOR Tips and Tricks in Python)
 * As well as notes from Data Scientifique (Nov, 2019)
 
-### Chapter 1: Getting you started: What are Linux commands and Jupyter Notebook?
+### Chapter 1: Getting you started: What are Linux commands and Jupyter Lab Notebook?
 
 To begin with, one can access the NeuralABC lab both using the computers in the stations (3 labs) at the university or at home. How can one access this at home? Well, using a VPN of course. To set up VPN, follow these steps (based on a real email from IITS Concordia 2019 and 2020):
 
@@ -59,7 +59,7 @@ Then, **sign into your account** (NETNAME and password) from home. To access the
 ``ssh your_file_lab_name@neuralabccs01``
 Then type in your password. 
 
-You can now access your files. FOR MORE INFORMATION ON HOW TO ACCESS JUPYTER NOTEBOOK FROM THE VPN SEE: 
+You can now access your files. FOR MORE INFORMATION ON HOW TO ACCESS JUPYTER LAB NOTEBOOK FROM THE VPN SEE: 
 
 * # *Forward port from server for to ssh connection to Jupyter (or other) located on the side bar*
 
@@ -88,7 +88,7 @@ _**Cool Linux commands**:_
 * ``cd FILE/``
 * ``module load anaconda3``
 * ``module load MODULE_OF_INTEREST`` (i.e DFA) - if you're working with a 
-* ``jupyter notebook``
+* ``jupyter lab``
 
 * Note: To go back, write = ``cd ..``
 
@@ -169,10 +169,10 @@ a. To remove an empty file = ``rmdir FILE_NAME``
 b. To create a new file (similar to touch mentioned earlier) = ``mkdir FILE_NAME``
 
 16) To exit from your files in ssh, use: ```control c, control c``` — this serves to wipe the memory and log out all of everything. 
-Can also use ``exit``, if all kernels on Jupyter notebook are closed.
+Can also use ``exit``, if all kernels on Jupyter lab notebook are closed.
 
-**_What is Jupiter Notebook?_**
+**_What is Jupiter Lab Notebook?_**
 
-One can think of Jupiter notebook as a platform for running Python code. Where does the script in Python code live? It’s saved on my computer on my root folder. Files are organized in a hierarchical structure (like roots of a tree). The biggest structure is known as the root. However, one can also file save as wherever you want (creating other paths to get to all your stored data).
+One can think of Jupiter lab notebook as a platform for running Python code. Where does the script in Python code live? It’s saved on my computer on my root folder. Files are organized in a hierarchical structure (like roots of a tree). The biggest structure is known as the root. However, one can also file save as wherever you want (creating other paths to get to all your stored data).
 
 Want to get more infomation about Python? We've got you covered! Please be sure to check out our CrashCourse on Part 2 of the Guide!
