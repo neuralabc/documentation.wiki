@@ -86,8 +86,8 @@ _**Cool Linux commands**:_
 * ``cd (YOUR_FILE_NAME)``
 * ``ll`` (Find your file). 
 * ``cd FILE/``
-* ``module load anaconda3``
-* ``module load MODULE_OF_INTEREST`` (i.e DFA) - if you're working with a 
+* ``module load anaconda``
+* ``module load MODULE_OF_INTEREST`` (i.e DFA) - if you're working with any additional modules
 * ``jupyter lab``
 
 * Note: To go back, write = ``cd ..``
