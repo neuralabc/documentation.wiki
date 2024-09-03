@@ -6,7 +6,7 @@ This page provides access to all documentation for processes and software used w
 - Interactive functional networks on the web [Neurosynth](https://www.neurosynth.org/)
 
 # Resources for New Students
-- [Getting Keys and PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
+- [Getting Keys and SP/PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
 - [Applying for travel awards](https://github.com/neuralabc/documentation/wiki/Travel-awards) (Graduate Students)
 
 # Working with the machines in the lab
