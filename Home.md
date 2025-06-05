@@ -2,8 +2,13 @@ Welcome to the documentation wiki!
 This page provides access to all documentation for processes and software used within NeuralABC.
 
 # Essential resources
+## Brain Structure and Function
 - [Neuroanatomy and Neuroscience Resources](https://github.com/neuralabc/documentation/wiki/Neuroanatomy-and-Neuroscience-Resources-(basics--))
 - Interactive functional networks on the web [Neurosynth](https://www.neurosynth.org/)
+
+## KINARM
+- Introduction and programming resources for Matlab and Simulink / Stateflow
+  - [KINARM Resources](https://github.com/neuralabc/documentation/wiki/Kinarm-Resources)
 
 # Resources for New Students
 - [Getting Keys and SP/PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
