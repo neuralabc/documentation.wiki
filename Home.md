@@ -29,6 +29,7 @@ This page provides access to all documentation for processes and software used w
 
 # Experimental setups, code, and instructions
 - [SPFT (Sequential Pinch-Force Task)](https://github.com/neuralabc/documentation/wiki/Sequential-Pinch-Force-Task-(SPFT))
+- [Kinarm Exoskeleton: Learning and Task Programming Resources] (https://github.com/neuralabc/documentation/wiki/Kinarm-Resources)
 
 # Useful code snippets and descriptions
 - [Generating parcels and computing summaries for subsequent analysis](https://github.com/neuralabc/documentation/wiki/Generating-parcels-and-computing-summaries-for-subsequent-analysis)
