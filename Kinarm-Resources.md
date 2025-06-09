@@ -20,7 +20,7 @@ Kinarm tasks are programmed using a combination of MATLAB scripts, Simulink mode
 
 To create your own experimental tasks in the Kinarm environment, you'll need to follow their custom task programming framework. Start here:
 
-- [Kinarm Custom Task Program Guide (PDF)](https://github.com/user-attachments/files/20615566/Creating-Task-Programs-for-Dexterit-E-3.10.pdf)
+- [Kinarm Custom Task Program Guide](https://kinarm.com/download/custom-task-program-guide-3-10/) (Create a free account on their website to download the document)
 
 This guide outlines how to structure your task code, set up the timing and logic, and interface with Kinarm hardware.
 
