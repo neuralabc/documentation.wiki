@@ -57,7 +57,7 @@ These cover topics like data analysis, visualization, programming techniques, an
 
 1. Watch the Kinarm introduction video.
 2. Complete the MATLAB, Simulink, and Stateflow Onramp courses.
-3. Refer to the Kinarm Custom Task Program Guide.
+3. Refer to the Dexterit-E user guide and Kinarm Custom Task Program Guide.
 4. Read through the Simulink and Stateflow help sections listed above.
 5. Explore the general MATLAB tutorials (optional).
 
