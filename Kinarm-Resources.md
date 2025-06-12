@@ -17,12 +17,15 @@ Kinarm tasks are programmed using a combination of MATLAB scripts, Simulink mode
 - [Stateflow Onramp](https://matlabacademy.mathworks.com/details/stateflow-onramp/stateflow)
 
 ## Task Programming with Kinarm
+To familiarize yourself with Dexterit-E (task execution platform) and the Kinarm Standard tests:
 
-To create your own experimental tasks in the Kinarm environment, you'll need to follow their custom task programming framework. Start here:
+- [Dexterit-e User Guide](https://kinarm.com/download/dexterit-e-user-guide-3-10/) (Create a free account on their website to download the document)
+- Helps to understand all the logic implemented in Stateflow with dexterit-E
 
-- [Kinarm Custom Task Program Guide](https://kinarm.com/download/custom-task-program-guide-3-10/) (Create a free account on their website to download the document)
+Then to create your own experimental tasks in the Kinarm environment, you'll need to follow their custom task programming framework. Start here:
 
-This guide outlines how to structure your task code, set up the timing and logic, and interface with Kinarm hardware.
+- [Kinarm Custom Task Program Guide](https://kinarm.com/download/custom-task-program-guide-3-10/) (Use your free account on their website to download the document)
+- This guide outlines how to structure your task code, set up the timing and logic, and interface with Kinarm hardware.
 
 Then build on your knowledge using these recommended help sections:
 
