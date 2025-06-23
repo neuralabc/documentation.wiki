@@ -1,4 +1,5 @@
 # Gaining Access to Concordia and Laboratory
+> Most recent information here: https://www.concordia.ca/artsci/psychology/student-life/access-requests.html
 ---
 ## Key Request: For lab keys to SP 319.00 (full suite, NeuralABC Lab) and S1 141.01 (Microscopy lab, also requires keycard access to S1).
 > Relevant: https://www.concordia.ca/content/dam/artsci/psychology/docs/Policies/Key-Request-Information.pdf
