@@ -18,6 +18,11 @@ Open source book from the Larson Lab
 - [Getting Keys and SP/PERFORM keycard access](https://github.com/neuralabc/documentation/wiki/Access-Card-and-Lab-Keys)
 - [Applying for travel awards](https://github.com/neuralabc/documentation/wiki/Travel-awards) (Graduate Students)
 
+# Resources for publishing in reasonably priced journals
+List of publishing venues that are supported within the university (some 100%, most only partial)
+- https://library.concordia.ca/research/open-access/open-access-publishing.php?guid=oafinder
+- https://library.concordia.ca/research/open-access/open-access-publishing.php
+
 # Working with the machines in the lab
 ## A comprehensive overview
 1. [Intro Guide: Welcome](https://github.com/neuralabc/documentation/wiki/Introductory-Guide-Part-1-%E2%80%94-Welcome-to-the-Neural-ABC-Lab-and-Linux!)
