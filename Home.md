@@ -22,6 +22,7 @@ Open source book from the Larson Lab
 List of publishing venues that are supported within the university (some 100%, most only partial)
 - https://library.concordia.ca/research/open-access/open-access-publishing.php?guid=oafinder
 - https://library.concordia.ca/research/open-access/open-access-publishing.php
+- https://www.crkn-rcdr.ca/en/open-access-publishing
 
 # Working with the machines in the lab
 ## A comprehensive overview
