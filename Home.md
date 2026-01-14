@@ -20,9 +20,12 @@ Open source book from the Larson Lab
 
 # Resources for publishing in reasonably priced journals
 List of publishing venues that are supported within the university (some 100%, most only partial)
-- https://library.concordia.ca/research/open-access/open-access-publishing.php?guid=oafinder
-- https://library.concordia.ca/research/open-access/open-access-publishing.php
-- https://www.crkn-rcdr.ca/en/open-access-publishing
+- [Institutional memberships and discounts for Concordia authors](https://library.concordia.ca/research/open-access/open-access-publishing.php?guid=memberships)
+- [Cross university list of OA publication discounts](https://www.crkn-rcdr.ca/en/open-access-publishing)
+
+General: Finding OA journals to publish in
+- [Journal Finders](https://library.concordia.ca/research/open-access/open-access-publishing.php?guid=oafinder)
+- [Manuscript matcher](https://mjl.clarivate.com/search-results)
 
 # Working with the machines in the lab
 ## A comprehensive overview
