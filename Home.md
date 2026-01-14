@@ -6,6 +6,10 @@ This page provides access to all documentation for processes and software used w
 - [Neuroanatomy and Neuroscience Resources](https://github.com/neuralabc/documentation/wiki/Neuroanatomy-and-Neuroscience-Resources-(basics--))
 - Interactive functional networks on the web [Neurosynth](https://www.neurosynth.org/)
 
+## Introduction to Principles of MRI
+Open source book from the Larson Lab
+- [Blurb](https://larsonlab.github.io/Teaching-Principles-of-MRI/) and [Book](https://larsonlab.github.io/MRI-education-resources/Introduction.html)
+
 ## KINARM
 - Introduction and programming resources for Matlab and Simulink / Stateflow
   - [KINARM Resources](https://github.com/neuralabc/documentation/wiki/Kinarm-Resources)
