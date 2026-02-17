@@ -78,5 +78,5 @@ source ~/.bashrc
 
 ## To connect subsequent times:
 
-Open FortiClient GUI, log in
+Open FortiClient GUI, log in, 
 run `fixvpn` in terminal
