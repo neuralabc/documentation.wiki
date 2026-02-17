@@ -50,16 +50,16 @@ Launch FortiClient GUI. You can do this via CLI with `forticlient gui` but it al
 
 Configure VPN as per https://www.concordia.ca/it/support/connect-from-home.html:
 
-Connection Name: Concordia VPN \n
-Remote Gateway: vpn.concordia.ca \n
-Customize port: 443 \n
-Client Certificate: None \n
+Connection Name: Concordia VPN  
+Remote Gateway: vpn.concordia.ca  
+Customize port: 443  
+Client Certificate: None  
 
 Complete Microsoft MFA login
 
-This SHOULD connect your VPN but you won't have internet access. 
-IP ping should work `ping 1.1.1.1`
-But domain names fail: `ping google.com` > “Name or service not known”
+This SHOULD connect your VPN but you won't have internet access.   
+IP ping should work `ping 1.1.1.1`  
+But domain names fail: `ping google.com` > “Name or service not known”  
 
 You have to fix this manually once, then you can write a helper:
 
@@ -98,5 +98,5 @@ source ~/.bashrc
 
 ## To connect subsequent times:
 
-Open FortiClient GUI, log in, 
+Open FortiClient GUI, log in,  
 run `fixvpn` in terminal
