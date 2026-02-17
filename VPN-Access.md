@@ -18,7 +18,7 @@ search concordia.ca net.concordia.ca
 ```
 
 
-# Summary
+# Workflow for Ubuntu 24.04 (might work elsewhere, untested)
 
 As of 17/02/2026, the following method works for installing and connecting through the VPN. Tested on Pop!_OS (Ubuntu 24.04)
 
