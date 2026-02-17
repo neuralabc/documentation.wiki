@@ -4,7 +4,7 @@ As of 17/02/2026, the following method works for installing and connecting throu
 
 Concordia VPN uses Microsoft SAML, which on Pop!_OS is most reliably handled by FortiClient (official repo). After connecting, FortiClient may break public DNS, so you apply a small DNS fix script.
 
-1. Install FortiClient from Fortinet repo (7.2)
+# 1. Install FortiClient from Fortinet repo (7.2)
 ```
 wget -O - https://repo.fortinet.com/repo/forticlient/7.2/debian/DEB-GPG-KEY \
   | gpg --dearmor | sudo tee /usr/share/keyrings/repo.fortinet.com.gpg >/dev/null
@@ -25,7 +25,7 @@ apt-cache policy forticlient
 forticlient version
 ```
 
-2. Connect (Microsoft SAML)
+# 2. Connect (Microsoft SAML)
 Launch FortiClient GUI. You can do this via CLI with `forticlient gui` but it also works just by launching the app. 
 
 Configure VPN as per https://www.concordia.ca/it/support/connect-from-home.html:
@@ -53,7 +53,7 @@ sudo resolvectl dns enp6s0 1.1.1.1 8.8.8.8
 ```
 Then `ping google.com` should work!
 
-4. Recommended: add a helper command `fixvpn`
+# 3. Recommended: add a helper command `fixvpn`
 Create script
 ```
 mkdir -p ~/bin #if it doesnt exist yet
