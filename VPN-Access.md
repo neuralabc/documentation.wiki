@@ -50,10 +50,10 @@ Launch FortiClient GUI. You can do this via CLI with `forticlient gui` but it al
 
 Configure VPN as per https://www.concordia.ca/it/support/connect-from-home.html:
 
-Connection Name: Concordia VPN
-Remote Gateway: vpn.concordia.ca
-Customize port: 443
-Client Certificate: None
+Connection Name: Concordia VPN \n
+Remote Gateway: vpn.concordia.ca \n
+Customize port: 443 \n
+Client Certificate: None \n
 
 Complete Microsoft MFA login
 
